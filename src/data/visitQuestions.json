@@ -1,0 +1,170 @@
+{
+  "playa-juan": {
+    "es": [
+      "¿Conviene combinar Río Hobo con el paseo del muelle?",
+      "Haz El Muelle y Mi Remanso por las calles del casco urbano. Deja Río Hobo para otro tramo con transporte propio."
+    ],
+    "en": [
+      "Can I combine Río Hobo with the pier walk?",
+      "Use town streets for El Muelle and Mi Remanso. Treat Río Hobo as a separate leg and arrange transport for it."
+    ],
+    "zh": [
+      "码头步行路线能顺路走到里奥奥博吗？",
+      "先沿城区街道串联码头和米雷曼索。里奥奥博作为单独一段，另安排交通。"
+    ]
+  },
+  "centro-el-carlos": {
+    "es": [
+      "¿Cómo separo el museo del volcán de lodo?",
+      "Busca primero el Centro Ecoturístico El Carlos Adentro para ver la colección. Guarda el Volcán de Lodo El Carlos como otro destino para llegar al cráter."
+    ],
+    "en": [
+      "How do I distinguish the museum from the mud volcano?",
+      "Search for the El Carlos Adentro Ecotourism Centre to see the collection. Save the El Carlos Mud Volcano separately for the crater visit."
+    ],
+    "zh": [
+      "考古馆和泥火山怎么区分？",
+      "看馆藏先搜索埃尔卡洛斯阿登特罗生态旅游中心。要看火山口，再把埃尔卡洛斯泥火山保存为另一个目的地。"
+    ]
+  },
+  "playa-mulatos": {
+    "es": [
+      "¿Cómo organizo el regreso después de caminar por la playa?",
+      "Acuerda el punto de recogida en el poblado de Mulatos antes de bajar a la arena y vuelve por el mismo acceso."
+    ],
+    "en": [
+      "How do I arrange the return after walking on the beach?",
+      "Agree on a pickup point in Mulatos village before heading to the sand, then walk back by the same access."
+    ],
+    "zh": [
+      "在穆拉托斯海滩走完后怎么搭车返回？",
+      "下到沙滩前先在穆拉托斯村约好上车地点，游览后从原入口折回。"
+    ]
+  },
+  "muelle-base-nautica": {
+    "es": [
+      "¿Qué reviso antes de hacer fila para embarcar?",
+      "Compara la compañía y el destino del billete con el punto de embarque. Deja libres las rampas mientras ordenas el equipaje."
+    ],
+    "en": [
+      "What should I check before queuing to board?",
+      "Match the carrier and destination on your ticket to the boarding point. Keep the ramps clear while sorting luggage."
+    ],
+    "zh": [
+      "排队登船前要核对什么？",
+      "先根据船票上的承运方和目的地确认登船点。整理行李时把坡道留给上下船的人。"
+    ]
+  },
+  "ensenada-rionegro": {
+    "es": [
+      "¿Cómo pido una salida centrada en el manglar?",
+      "Al reservar, indica que quieres ver la Ensenada de Rionegro y el paso del agua abierta al manglar. Aclara el punto de salida y regreso con el operador."
+    ],
+    "en": [
+      "How do I ask for a trip focused on the mangroves?",
+      "When booking, name Rionegro Inlet and ask to see where open water meets the mangroves. Agree on the departure and return points with the operator."
+    ],
+    "zh": [
+      "如何预约以红树林为重点的船程？",
+      "订船时说明想去里奥内格罗海湾，看开阔水面与红树林相接的地方，并和船家约定上下船地点。"
+    ]
+  },
+  "cienaga-marimonda": {
+    "es": [
+      "¿Cómo distingo La Marimonda de El Salado al planificar?",
+      "Guarda los dos destinos por separado. Para La Marimonda, pide un acceso desde el que se vea la transición de vegetación a agua abierta."
+    ],
+    "en": [
+      "How do I distinguish La Marimonda from El Salado when planning?",
+      "Save the two places separately. For La Marimonda, ask for an access point overlooking the transition from vegetation to open water."
+    ],
+    "zh": [
+      "规划时怎么区分拉马里蒙达和埃尔萨拉多？",
+      "把两处湿地分开保存。去拉马里蒙达时，询问哪个入口能看到沿岸植被过渡到开阔水面的地方。"
+    ]
+  },
+  "mercado-publico-de-lorica": {
+    "es": [
+      "¿Qué lado del mercado conviene ver primero?",
+      "Empieza por las arcadas de la Plaza de Bolívar. Después cruza hacia el corredor que mira al Sinú y deja la comida para el regreso a los puestos."
+    ],
+    "en": [
+      "Which side of the market should I see first?",
+      "Start with the arcades facing Plaza de Bolívar. Then continue to the corridor overlooking the Sinú and save your meal for the return to the stalls."
+    ],
+    "zh": [
+      "洛里卡公共市场先看哪一边？",
+      "先看玻利瓦尔广场一侧的拱廊，再沿走廊去看朝向锡努河的一边。回到摊位区再用餐。"
+    ]
+  },
+  "catedral-san-jeronimo": {
+    "es": [
+      "¿Qué puedo ver si solo dispongo de una parada corta?",
+      "Quédate en el eje del Parque Simón Bolívar para encuadrar las torres y la portada. Acércate después a ver los arcos apuntados."
+    ],
+    "en": [
+      "What can I see on a short stop?",
+      "Stand on the central axis of Simón Bolívar Park to frame the towers and doorway. Then walk closer to see the pointed arches."
+    ],
+    "zh": [
+      "停留时间很短，主教座堂怎么看？",
+      "先站在西蒙·玻利瓦尔公园的中轴上，看双塔与正门的整体构图，再走近细看尖拱。"
+    ]
+  },
+  "monumento-al-porro": {
+    "es": [
+      "¿Tengo que cruzar la glorieta para hacer una foto?",
+      "Usa la acera de la terminal. Cambia de ángulo desde la acera para separar visualmente a los bailarines."
+    ],
+    "en": [
+      "Do I need to cross the roundabout for a photo?",
+      "Use the pavement by the terminal. Shift your angle along the pavement until the two dancers are visually distinct."
+    ],
+    "zh": [
+      "拍波罗舞雕塑要穿过环岛吗？",
+      "在客运站人行道拍摄即可。沿人行道换个角度，把两位舞者的轮廓分开。"
+    ]
+  },
+  "planchones-del-sinu": {
+    "es": [
+      "¿Qué miro antes de embarcar?",
+      "Desde la zona de espera, deja pasar una maniobra completa. Ubica la rampa y espera a que salgan los pasajeros antes de avanzar."
+    ],
+    "en": [
+      "What should I look for before boarding?",
+      "Watch one full docking cycle from the waiting area. Locate the landing and let passengers disembark before moving forward."
+    ],
+    "zh": [
+      "上锡努河渡船前先看什么？",
+      "在等候区观察一次完整靠岸，认清登船坡道。等乘客下完船再往前走。"
+    ]
+  },
+  "volcan-de-lodo": {
+    "es": [
+      "¿Qué se puede observar desde un mirador habilitado?",
+      "Busca un encuadre que reúna el contorno del cráter y el litoral. Mantente en el área de observación indicada por el personal."
+    ],
+    "en": [
+      "What can I see from the designated lookout?",
+      "Find a view that includes the crater outline and coastline. Stay within the viewing area indicated by staff."
+    ],
+    "zh": [
+      "从开放观景区能看到什么？",
+      "找能同时看见火山口轮廓和海岸的角度，在工作人员标示的观景范围内观察。"
+    ]
+  },
+  "castillo-de-arboletes": {
+    "es": [
+      "¿Dónde conviene reunirse si el grupo se separa?",
+      "Al llegar, usa la recepción para ubicar el acceso a las piscinas y acuerda con el grupo un punto común antes de entrar al circuito acuático."
+    ],
+    "en": [
+      "Where should my group meet if we split up?",
+      "Use reception to locate the pool entrance and agree on a meeting point before entering the water attractions."
+    ],
+    "zh": [
+      "同行者分开游玩时，在哪里会合？",
+      "从接待处先辨认泳池入口，进入水上游乐区前和同行者约好会合点。"
+    ]
+  }
+}
