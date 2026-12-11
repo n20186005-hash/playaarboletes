@@ -1,4 +1,10 @@
 {
+  "accessibility": {
+    "toggleTheme": "切换主题",
+    "closePhoto": "关闭大图",
+    "previousPhoto": "上一张照片",
+    "nextPhoto": "下一张照片"
+  },
   "meta": {
     "title": "Playa Arboletes 阿沃莱特斯海滩（安蒂奥基亚）：照片、交通与玩法",
     "description": "了解哥伦比亚安蒂奥基亚省的 Playa Arboletes 海滩：它位于何处、如何从蒙特里亚和麦德林前往、真实照片、可玩项目、服务设施与旅行建议。"

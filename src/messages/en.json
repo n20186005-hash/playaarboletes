@@ -1,4 +1,10 @@
 {
+  "accessibility": {
+    "toggleTheme": "Toggle theme",
+    "closePhoto": "Close enlarged photo",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo"
+  },
   "meta": {
     "title": "Playa Arboletes Beach, Antioquia: Photos, How to Get There & What to Do",
     "description": "Visit Playa Arboletes in Antioquia, Colombia: where it is, how to get there from Montería and Medellín, photos, what to do, services and travel tips for your visit."

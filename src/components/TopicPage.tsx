@@ -37,7 +37,7 @@ export default function TopicPage({ topic, locale, baseUrl, selfUrl }: Props) {
   return (
     <article className="section-padding" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto">
-        <nav className="text-sm mb-4" style={{ color: 'var(--text-muted)' }} aria-label="Breadcrumb">
+        <nav className="text-sm mb-4" style={{ color: 'var(--text-muted)' }} aria-label={{ es: 'Ruta de navegación', en: 'Breadcrumb', zh: '面包屑导航' }[locale]}>
           <a href={`/${locale}`} style={{ color: 'var(--accent)' }}>
             Playa Arboletes
           </a>

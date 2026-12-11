@@ -5,7 +5,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/CALLEJ%C3%93N%20DE%20LAS%20PALMAS.png",
     "town": "Necoclí, Antioquia",
     "map": "Callejón de las Palmas, Necoclí, Antioquia, Colombia",
-    "operator": "Alcaldía de Necoclí / establecimientos del callejón",
     "copy": {
       "es": {
         "name": "Callejón de las Palmas",
@@ -26,7 +25,8 @@
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
         "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
-        "visitTip": "Compara una escena de pesca con otra de la vida del pueblo. Desde la boca del callejón puedes encuadrar palmas y murales sin ocupar las terrazas."
+        "visitTip": "Compara una escena de pesca con otra de la vida del pueblo. Desde la boca del callejón puedes encuadrar palmas y murales sin ocupar las terrazas.",
+        "management": "Alcaldía de Necoclí / establecimientos del callejón"
       },
       "en": {
         "name": "Palm Alley, Necoclí",
@@ -47,7 +47,8 @@
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
         "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
-        "visitTip": "Compare a fishing scene with one of town life. From the lane entrance, frame palms and murals without standing in café seating."
+        "visitTip": "Compare a fishing scene with one of town life. From the lane entrance, frame palms and murals without standing in café seating.",
+        "management": "Necoclí municipal government and businesses in the lane"
       },
       "zh": {
         "name": "内科克利棕榈小巷",
@@ -68,7 +69,8 @@
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
         "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
-        "visitTip": "比较描绘捕鱼和城镇日常的墙画。从巷口把棕榈和墙画一同收入画面，给沿街店铺的露台留出通道。"
+        "visitTip": "比较描绘捕鱼和城镇日常的墙画。从巷口把棕榈和墙画一同收入画面，给沿街店铺的露台留出通道。",
+        "management": "内科克利市政府与巷内商家"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -80,7 +82,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/ARBOL%20MAGICO%20DEL%20AMOR%20Y%20LA%20VIDA.png",
     "town": "Necoclí, Antioquia",
     "map": "Árbol del Amor y la Vida, El Hoyito, Necoclí, Antioquia, Colombia",
-    "operator": "Finca de El Hoyito",
     "copy": {
       "es": {
         "name": "Árbol Mágico del Amor y la Vida",
@@ -101,7 +102,8 @@
         "kind": "Acceso por propiedad rural",
         "hours": "Acuerda una hora con la propiedad antes de salir. La luz de día no implica que el portón esté abierto.",
         "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar.",
-        "visitTip": "Rodea el caracolí por el terreno permitido y fíjate en la abertura del tronco a contraluz. Haz la foto desde fuera para dejar espacio al siguiente visitante."
+        "visitTip": "Rodea el caracolí por el terreno permitido y fíjate en la abertura del tronco a contraluz. Haz la foto desde fuera para dejar espacio al siguiente visitante.",
+        "management": "Finca de El Hoyito"
       },
       "en": {
         "name": "Tree of Love and Life at El Hoyito",
@@ -122,7 +124,8 @@
         "kind": "Rural property visit",
         "hours": "Agree a time with the landholder before setting out. Daylight does not guarantee an open gate.",
         "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering.",
-        "visitTip": "Walk around the caracolí on permitted ground and spot the backlit opening in its trunk. Photograph it from outside to give the next visitor room."
+        "visitTip": "Walk around the caracolí on permitted ground and spot the backlit opening in its trunk. Photograph it from outside to give the next visitor room.",
+        "management": "El Hoyito farm"
       },
       "zh": {
         "name": "埃尔奥伊托爱情与生命之树",
@@ -143,7 +146,8 @@
         "kind": "乡村私人土地参观",
         "hours": "出发前与土地管理方约好时间，不能仅凭天色判断大门是否开放。",
         "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。",
-        "visitTip": "沿允许进入的地面绕树观察，逆光看树干的开口。站在树外拍摄，给后面的游客留出空间。"
+        "visitTip": "沿允许进入的地面绕树观察，逆光看树干的开口。站在树外拍摄，给后面的游客留出空间。",
+        "management": "埃尔奥伊托农庄"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -155,7 +159,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/CASA%20DE%20NUESTRAS%20CULTURAS.png",
     "town": "Necoclí, Antioquia",
     "map": "Casa de Nuestras Culturas Eloísa Garcés Ladeus, Necoclí, Antioquia, Colombia",
-    "operator": "Casa de Nuestras Culturas Eloísa Garcés Ladeus",
     "copy": {
       "es": {
         "name": "Casa de Nuestras Culturas Eloísa Garcés Ladeus",
@@ -176,7 +179,8 @@
         "kind": "Centro cultural",
         "hours": "Confirma en recepción la apertura de la sala de visita y, por separado, la disponibilidad de actividades.",
         "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva.",
-        "visitTip": "Empieza en la biblioteca y pregunta al personal qué salas se pueden ver. Desde el lado público, compara la vista al mar de la sala de lectura con los espacios de ensayo."
+        "visitTip": "Empieza en la biblioteca y pregunta al personal qué salas se pueden ver. Desde el lado público, compara la vista al mar de la sala de lectura con los espacios de ensayo.",
+        "management": "Casa de Nuestras Culturas Eloísa Garcés Ladeus"
       },
       "en": {
         "name": "Eloísa Garcés Ladeus Cultural House",
@@ -197,7 +201,8 @@
         "kind": "Cultural centre",
         "hours": "Ask reception when the visitor room opens and whether activities are running that day.",
         "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation.",
-        "visitTip": "Start at the library and ask staff which rooms you can visit. From the public areas, compare the reading room’s sea view with the rehearsal spaces."
+        "visitTip": "Start at the library and ask staff which rooms you can visit. From the public areas, compare the reading room’s sea view with the rehearsal spaces.",
+        "management": "Eloísa Garcés Ladeus Cultural Centre"
       },
       "zh": {
         "name": "埃洛伊萨·加尔塞斯文化之家",
@@ -218,7 +223,8 @@
         "kind": "文化场馆",
         "hours": "向接待处查当日展室开放时间；活动是否举行另行询问。",
         "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。",
-        "visitTip": "从图书馆开始，向工作人员询问哪些房间可参观。在公共区域比较阅览室的海景和排练场地的布局。"
+        "visitTip": "从图书馆开始，向工作人员询问哪些房间可参观。在公共区域比较阅览室的海景和排练场地的布局。",
+        "management": "埃洛伊莎·加尔塞斯·拉德乌斯文化中心"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -230,7 +236,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/Cementerio%20Necocli.png",
     "town": "Necoclí, Antioquia",
     "map": "Cementerio Municipal de Necoclí, Necoclí, Antioquia, Colombia",
-    "operator": "Cementerio Municipal de Necoclí",
     "copy": {
       "es": {
         "name": "Cementerio Municipal de Necoclí",
@@ -251,7 +256,8 @@
         "kind": "Cementerio municipal",
         "hours": "Consulta el horario en la entrada. Un funeral puede modificar el recorrido por las secciones.",
         "fees": "No hay una tarifa de visita confirmada en la fuente municipal. Pregunta en la portería antes de entrar.",
-        "visitTip": "Lee los nombres de los bloques desde el camino principal. Si hay un funeral, da prioridad a las familias y deja las fotografías para otra parada."
+        "visitTip": "Lee los nombres de los bloques desde el camino principal. Si hay un funeral, da prioridad a las familias y deja las fotografías para otra parada.",
+        "management": "Cementerio Municipal de Necoclí"
       },
       "en": {
         "name": "Necoclí's Seafront Cemetery",
@@ -272,7 +278,8 @@
         "kind": "Municipal cemetery",
         "hours": "Check gate hours at the entrance. A funeral may affect access to individual sections.",
         "fees": "The municipal source gives no confirmed visitor tariff. Ask at the gate before entering.",
-        "visitTip": "Read the burial-block names from the main path. If a funeral is taking place, give families room and take photographs at another stop."
+        "visitTip": "Read the burial-block names from the main path. If a funeral is taking place, give families room and take photographs at another stop.",
+        "management": "Necoclí Municipal Cemetery"
       },
       "zh": {
         "name": "内科克利海滨市立墓园",
@@ -293,7 +300,8 @@
         "kind": "市立墓园",
         "hours": "在门口查开闭时间，有葬礼时部分分区会临时调整通行。",
         "fees": "市政资料未列出核实的参观收费，请在园门确认。",
-        "visitTip": "从主路辨认墓区的名称。遇到葬礼时把通道留给家属，可把拍摄安排到下一站。"
+        "visitTip": "从主路辨认墓区的名称。遇到葬礼时把通道留给家属，可把拍摄安排到下一站。",
+        "management": "内科克利市立公墓"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -305,7 +313,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/CENTRO%20ECOTURISTICO%20ARQUEOLOGICO%20EL%20CARLOS.png",
     "town": "Necoclí, Antioquia",
     "map": "Centro Ecoturístico El Carlos Adentro, Necoclí, Antioquia, Colombia",
-    "operator": "Centro Ecoturístico y Arqueológico El Carlos",
     "copy": {
       "es": {
         "name": "Centro Ecoturístico y Arqueológico El Carlos",
@@ -327,7 +334,8 @@
         "hours": "Confirma en recepción la apertura de la sala de visita y, por separado, la disponibilidad de actividades.",
         "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva.",
         "visitTip": "Observa cómo los postes y la cubierta de palma definen la maloca. Dentro, compara una urna ceremonial con una herramienta de trabajo y pregunta por sus usos.",
-        "historyDetail": "El inventario municipal cuenta 170 piezas en la colección y registra elementos de uso ceremonial y cotidiano. La maloca reúne la arquitectura tradicional de palma con la presentación de ese patrimonio."
+        "historyDetail": "El inventario municipal cuenta 170 piezas en la colección y registra elementos de uso ceremonial y cotidiano. La maloca reúne la arquitectura tradicional de palma con la presentación de ese patrimonio.",
+        "management": "Centro Ecoturístico y Arqueológico El Carlos"
       },
       "en": {
         "name": "El Carlos Archaeology and Ecotourism Centre",
@@ -349,7 +357,8 @@
         "hours": "Ask reception when the visitor room opens and whether activities are running that day.",
         "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation.",
         "visitTip": "Notice how wooden posts and the palm roof shape the maloca. Inside, compare a ceremonial urn with a tool and ask what each was used for.",
-        "historyDetail": "The municipal inventory lists 170 objects, including pieces for ceremonies and daily use. The palm-roofed maloca brings traditional architecture and the archaeological collection together."
+        "historyDetail": "The municipal inventory lists 170 objects, including pieces for ceremonies and daily use. The palm-roofed maloca brings traditional architecture and the archaeological collection together.",
+        "management": "El Carlos Ecotourism and Archaeology Centre"
       },
       "zh": {
         "name": "埃尔卡洛斯考古与生态中心",
@@ -371,7 +380,8 @@
         "hours": "向接待处查当日展室开放时间；活动是否举行另行询问。",
         "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。",
         "visitTip": "先观察木柱和棕榈屋顶如何构成传统长屋。入内后比较仪式用陶瓮和劳动工具，并询问各自的用途。",
-        "historyDetail": "市政府旅游名录记载馆藏共 170 件，涵盖礼仪与日常用品。棕榈屋顶的传统长屋把建筑本身与考古展品放在同一个参观空间。"
+        "historyDetail": "市政府旅游名录记载馆藏共 170 件，涵盖礼仪与日常用品。棕榈屋顶的传统长屋把建筑本身与考古展品放在同一个参观空间。",
+        "management": "埃尔卡洛斯生态旅游与考古中心"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -383,7 +393,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/CERRO%20DEL%20AGUILA%20NECOCLI.png",
     "town": "Necoclí, Antioquia",
     "map": "Cerro del Águila, Necoclí, Antioquia, Colombia",
-    "operator": "Acceso rural de Bobal / guías locales",
     "copy": {
       "es": {
         "name": "Cerro del Águila",
@@ -404,7 +413,8 @@
         "kind": "Sendero de colina",
         "hours": "Fija con el guía hora de salida y regreso antes del anochecer; confirma si el sendero se puede usar tras la lluvia.",
         "fees": "Aclara si el precio del guía cubre transporte y permisos para cruzar predios.",
-        "visitTip": "Desde el mirador, localiza la playa Bobal, la boca de la ensenada y el relieve interior en ese orden. Una foto panorámica permite conservar las tres referencias."
+        "visitTip": "Desde el mirador, localiza la playa Bobal, la boca de la ensenada y el relieve interior en ese orden. Una foto panorámica permite conservar las tres referencias.",
+        "management": "Acceso rural de Bobal / guías locales"
       },
       "en": {
         "name": "Eagle Hill above Bobal",
@@ -425,7 +435,8 @@
         "kind": "Hill trail",
         "hours": "Set a start and return time with the guide before dark. Check whether rain has affected the approach.",
         "fees": "Check whether a guiding quote covers transport and permission to cross private land.",
-        "visitTip": "From the lookout, pick out Bobal Beach, the inlet mouth and the inland hills in that order. A panorama can capture all three."
+        "visitTip": "From the lookout, pick out Bobal Beach, the inlet mouth and the inland hills in that order. A panorama can capture all three.",
+        "management": "Bobal rural access and local guides"
       },
       "zh": {
         "name": "博瓦尔海岸鹰山",
@@ -446,7 +457,8 @@
         "kind": "山地小径",
         "hours": "与向导约好出发与天黑前的返程时间，下雨后先查小径能否通行。",
         "fees": "询问向导报价是否包含接驳及穿过私人土地的许可。",
-        "visitTip": "到观景处后依次找博瓦尔海滩、海湾入口和内陆山地。用全景拍摄可把三处地貌放在同一张照片中。"
+        "visitTip": "到观景处后依次找博瓦尔海滩、海湾入口和内陆山地。用全景拍摄可把三处地貌放在同一张照片中。",
+        "management": "博瓦尔乡村入口与当地向导"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -458,7 +470,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/CIENEGA%20DE%20LA%20MARIMONDA%20NECOCL%C3%8D.png",
     "town": "Necoclí, Antioquia",
     "map": "Ciénaga de la Marimonda, Necoclí, Antioquia, Colombia",
-    "operator": "CORPOURABA · distrito regional de manejo integrado",
     "copy": {
       "es": {
         "name": "Ciénaga de la Marimonda",
@@ -479,7 +490,8 @@
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
         "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
-        "visitTip": "Dedica unos minutos a recorrer con prismáticos el límite entre vegetación y agua abierta. Toma una foto amplia desde el acceso para mostrar el tamaño de la ciénaga."
+        "visitTip": "Dedica unos minutos a recorrer con prismáticos el límite entre vegetación y agua abierta. Toma una foto amplia desde el acceso para mostrar el tamaño de la ciénaga.",
+        "management": "CORPOURABA · distrito regional de manejo integrado"
       },
       "en": {
         "name": "La Marimonda Freshwater Lagoon",
@@ -500,7 +512,8 @@
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
         "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
-        "visitTip": "Spend a few minutes scanning the boundary between vegetation and open water with binoculars. A wide shot from the access point shows the wetland’s scale."
+        "visitTip": "Spend a few minutes scanning the boundary between vegetation and open water with binoculars. A wide shot from the access point shows the wetland’s scale.",
+        "management": "CORPOURABA, regional integrated management district"
       },
       "zh": {
         "name": "马里蒙达淡水潟湖",
@@ -521,7 +534,8 @@
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
         "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
-        "visitTip": "在入口处用望远镜沿着水草和开阔水面的交界慢慢观察。拍一张广角照片，可以看出湿地的尺度。"
+        "visitTip": "在入口处用望远镜沿着水草和开阔水面的交界慢慢观察。拍一张广角照片，可以看出湿地的尺度。",
+        "management": "乌拉瓦区域自治管理机构（CORPOURABA）区域综合管理区"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -533,7 +547,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/CI%C3%89NAGA%20EL%20SALADO.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Ciénaga El Salado, Necoclí, Antioquia, Colombia",
-    "operator": "CORPOURABA · distrito regional de manejo integrado",
     "copy": {
       "es": {
         "name": "Ciénaga El Salado",
@@ -554,7 +567,8 @@
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
         "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
-        "visitTip": "En vez de seguir una sola ave, observa un punto fijo en el margen inundable. La espera permite ver qué animales usan el agua somera y cuáles permanecen entre la vegetación."
+        "visitTip": "En vez de seguir una sola ave, observa un punto fijo en el margen inundable. La espera permite ver qué animales usan el agua somera y cuáles permanecen entre la vegetación.",
+        "management": "CORPOURABA · distrito regional de manejo integrado"
       },
       "en": {
         "name": "El Salado Wetland",
@@ -575,7 +589,8 @@
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
         "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
-        "visitTip": "Watch one stretch of the floodable edge for a while. You can see which animals use the shallows and which stay in the vegetation."
+        "visitTip": "Watch one stretch of the floodable edge for a while. You can see which animals use the shallows and which stay in the vegetation.",
+        "management": "CORPOURABA, regional integrated management district"
       },
       "zh": {
         "name": "埃尔萨拉多湿地",
@@ -596,7 +611,8 @@
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
         "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
-        "visitTip": "在易被水淹的岸边选一段固定视野，静候片刻，观察哪些动物在浅水活动、哪些留在植被间。"
+        "visitTip": "在易被水淹的岸边选一段固定视野，静候片刻，观察哪些动物在浅水活动、哪些留在植被间。",
+        "management": "乌拉瓦区域自治管理机构（CORPOURABA）区域综合管理区"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -608,7 +624,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/ENSENADA%20DE%20RIONEGRO%20NECOCLI.png",
     "town": "Necoclí, Antioquia",
     "map": "Ensenada de Rionegro, Necoclí, Antioquia, Colombia",
-    "operator": "CORPOURABA / operadores de navegación",
     "copy": {
       "es": {
         "name": "Ensenada de Rionegro",
@@ -629,7 +644,8 @@
         "kind": "Ensenada y manglar",
         "hours": "Confirma con el patrón salida y regreso antes de acercarte al embarcadero; el itinerario depende de la navegación.",
         "fees": "Pide precio de ida y vuelta y confirma si hay guía y desembarque incluidos.",
-        "visitTip": "Pide al operador que señale el paso de agua abierta a manglar. Fotografía las raíces desde la embarcación y deja espacio en el encuadre para mostrar dónde se encuentran río y mar."
+        "visitTip": "Pide al operador que señale el paso de agua abierta a manglar. Fotografía las raíces desde la embarcación y deja espacio en el encuadre para mostrar dónde se encuentran río y mar.",
+        "management": "CORPOURABA / operadores de navegación"
       },
       "en": {
         "name": "Rionegro Mangrove Inlet",
@@ -650,7 +666,8 @@
         "kind": "Inlet and mangroves",
         "hours": "Confirm sailing and return times with the skipper before going to the landing. The route depends on navigation conditions.",
         "fees": "Ask for a return quote and check whether guiding and a landing are included.",
-        "visitTip": "Ask the boat operator to point out the transition from open water to mangrove. Photograph roots from the boat and leave room in the frame for the meeting of river and sea."
+        "visitTip": "Ask the boat operator to point out the transition from open water to mangrove. Photograph roots from the boat and leave room in the frame for the meeting of river and sea.",
+        "management": "CORPOURABA and boat operators"
       },
       "zh": {
         "name": "里奥内格罗红树林海湾",
@@ -671,7 +688,8 @@
         "kind": "海湾与红树林",
         "hours": "先向船方确认出航与回程时间再去码头，实际航线取决于当日航行条件。",
         "fees": "询往返船价，并确认是否含讲解与登陆。",
-        "visitTip": "请船家指出开阔水面进入红树林的位置。从船上拍根系，构图时保留河流与海水相接的水面。"
+        "visitTip": "请船家指出开阔水面进入红树林的位置。从船上拍根系，构图时保留河流与海水相接的水面。",
+        "management": "乌拉瓦区域自治管理机构（CORPOURABA）与船运经营方"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -683,7 +701,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/IGLESIA%20NUESTRA%20SE%C3%91ORA%20DEL%20CARMEN%20NECOCLI.png",
     "town": "Necoclí, Antioquia",
     "map": "Iglesia de Nuestra Señora del Carmen, Necoclí, Antioquia, Colombia",
-    "operator": "Parroquia Nuestra Señora del Carmen, Necoclí",
     "copy": {
       "es": {
         "name": "Iglesia de Nuestra Señora del Carmen",
@@ -704,7 +721,8 @@
         "kind": "Iglesia católica",
         "hours": "Pregunta por las misas y el acceso para visitas. La plaza exterior puede recorrerse aun cuando el templo esté cerrado.",
         "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior.",
-        "visitTip": "Antes de entrar, toma la fachada desde el parque. Dentro, sigue el eje de la nave hasta distinguir las molduras doradas y las imágenes, dejando libre el paso hacia el altar."
+        "visitTip": "Antes de entrar, toma la fachada desde el parque. Dentro, sigue el eje de la nave hasta distinguir las molduras doradas y las imágenes, dejando libre el paso hacia el altar.",
+        "management": "Parroquia Nuestra Señora del Carmen, Necoclí"
       },
       "en": {
         "name": "Our Lady of Carmen Church",
@@ -725,7 +743,8 @@
         "kind": "Catholic church",
         "hours": "Ask about Mass and visitor access. The outside square can be visited while the church is closed.",
         "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside.",
-        "visitTip": "Photograph the façade from the park before entering. Inside, follow the nave’s sightline to pick out gilt mouldings and devotional images, keeping the way to the altar clear."
+        "visitTip": "Photograph the façade from the park before entering. Inside, follow the nave’s sightline to pick out gilt mouldings and devotional images, keeping the way to the altar clear.",
+        "management": "Our Lady of Mount Carmel Parish, Necoclí"
       },
       "zh": {
         "name": "卡门圣母教堂",
@@ -746,7 +765,8 @@
         "kind": "天主教堂",
         "hours": "先问弥撒与参观时间；即使教堂关门，仍可留在外部广场欣赏立面。",
         "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。",
-        "visitTip": "入内前可从公园拍正立面。走进中殿后沿中轴看金色线脚和圣像，保持通往祭坛的走道畅通。"
+        "visitTip": "入内前可从公园拍正立面。走进中殿后沿中轴看金色线脚和圣像，保持通往祭坛的走道畅通。",
+        "management": "内科克利卡尔梅尔圣母堂区"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -758,7 +778,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/MALECON%20DE%20LAS%20AMNERICAS.png",
     "town": "Necoclí, Antioquia",
     "map": "Malecón de las Américas, Necoclí, Antioquia, Colombia",
-    "operator": "Alcaldía de Necoclí",
     "copy": {
       "es": {
         "name": "Malecón de las Américas",
@@ -780,7 +799,8 @@
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
         "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
         "visitTip": "Empieza donde una calle del pueblo desemboca en el malecón. Recorre el paseo hasta un acceso a la playa y vuelve por el lado urbano para apreciar su conexión con los comercios.",
-        "historyDetail": "Los pasos transversales conectan las calles con el agua, mientras el paseo longitudinal cose el borde urbano. Esta diferencia se aprecia al caminar primero desde el pueblo y después en paralelo a la playa."
+        "historyDetail": "Los pasos transversales conectan las calles con el agua, mientras el paseo longitudinal cose el borde urbano. Esta diferencia se aprecia al caminar primero desde el pueblo y después en paralelo a la playa.",
+        "management": "Alcaldía de Necoclí"
       },
       "en": {
         "name": "Las Américas Seafront Promenade",
@@ -802,7 +822,8 @@
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
         "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
         "visitTip": "Start where a town street meets the promenade. Walk to a beach entrance and return along the town side to see how the shops connect to the waterfront.",
-        "historyDetail": "Cross paths connect the streets to the water, while the promenade runs along the town edge. Walk first from the town and then parallel to the beach to see both functions."
+        "historyDetail": "Cross paths connect the streets to the water, while the promenade runs along the town edge. Walk first from the town and then parallel to the beach to see both functions.",
+        "management": "Necoclí municipal government"
       },
       "zh": {
         "name": "美洲滨海步道",
@@ -824,7 +845,8 @@
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
         "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
         "visitTip": "从一条城区街道与滨海步道相接的路口出发，沿海走到沙滩入口，再从靠城一侧折回，观察商铺与滨海空间如何相连。",
-        "historyDetail": "横向通道把城区街道接到水边，纵向步道则沿着城区边缘展开。先从街区走向海边，再沿海滩平行步行，就能体会两种通道的不同用途。"
+        "historyDetail": "横向通道把城区街道接到水边，纵向步道则沿着城区边缘展开。先从街区走向海边，再沿海滩平行步行，就能体会两种通道的不同用途。",
+        "management": "内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -836,7 +858,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/MUELLE%20TURISTICO-BASE%20NAUTICA%20NECOCLI.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Base Náutica de Necoclí, Necoclí, Antioquia, Colombia",
-    "operator": "Base Náutica de Necoclí / compañías de transporte",
     "copy": {
       "es": {
         "name": "Muelle de la Base Náutica",
@@ -857,7 +878,8 @@
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
         "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
-        "visitTip": "Confirma el punto de embarque en tu billete antes de entrar en una fila. Desde tierra puedes ver los pilotes y la plataforma sin acercarte a equipajes ni rampas."
+        "visitTip": "Confirma el punto de embarque en tu billete antes de entrar en una fila. Desde tierra puedes ver los pilotes y la plataforma sin acercarte a equipajes ni rampas.",
+        "management": "Base Náutica de Necoclí / compañías de transporte"
       },
       "en": {
         "name": "Necoclí Passenger Pier",
@@ -878,7 +900,8 @@
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
         "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
-        "visitTip": "Check the boarding point on your ticket before joining a queue. From land, you can see the piles and platform while staying clear of luggage and ramps."
+        "visitTip": "Check the boarding point on your ticket before joining a queue. From land, you can see the piles and platform while staying clear of luggage and ramps.",
+        "management": "Necoclí nautical terminal and transport companies"
       },
       "zh": {
         "name": "内科克利客运码头",
@@ -899,7 +922,8 @@
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
         "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
-        "visitTip": "排队前先按船票核对登船点。在陆地一侧就能看到支撑桩和平台，给行李搬运和登船坡道留出空间。"
+        "visitTip": "排队前先按船票核对登船点。在陆地一侧就能看到支撑桩和平台，给行李搬运和登船坡道留出空间。",
+        "management": "内科克利海运码头与运输公司"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -911,7 +935,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/MURALES%20NECOCLI.png",
     "town": "Necoclí, Antioquia",
     "map": "Escuela Gerardo Ocampo, Necoclí, Antioquia, Colombia",
-    "operator": "Escuela Gerardo Ocampo / municipio de Necoclí",
     "copy": {
       "es": {
         "name": "Murales de la Escuela Gerardo Ocampo",
@@ -932,7 +955,8 @@
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
         "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
-        "visitTip": "Compara los rostros pintados junto a la escuela con los animales de los accesos a El Turista. Si haces fotos, encuadra el muro desde la acera y deja libres las puertas."
+        "visitTip": "Compara los rostros pintados junto a la escuela con los animales de los accesos a El Turista. Si haces fotos, encuadra el muro desde la acera y deja libres las puertas.",
+        "management": "Escuela Gerardo Ocampo / municipio de Necoclí"
       },
       "en": {
         "name": "Gerardo Ocampo School Street Murals",
@@ -953,7 +977,8 @@
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
         "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
-        "visitTip": "Compare the portraits by the school with the wildlife painted near El Turista’s beach approaches. Frame the walls from the pavement and keep the gates clear."
+        "visitTip": "Compare the portraits by the school with the wildlife painted near El Turista’s beach approaches. Frame the walls from the pavement and keep the gates clear.",
+        "management": "Gerardo Ocampo School and Necoclí municipality"
       },
       "zh": {
         "name": "赫拉尔多·奥坎波学校街头壁画",
@@ -974,7 +999,8 @@
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
         "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
-        "visitTip": "先看学校附近墙画里的人物肖像，再到游客海滩入口比较动物图案。从人行道拍墙画，给校门留出通道。"
+        "visitTip": "先看学校附近墙画里的人物肖像，再到游客海滩入口比较动物图案。从人行道拍墙画，给校门留出通道。",
+        "management": "赫拉尔多·奥坎波学校与内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -986,7 +1012,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/PLAYA%20EL%20PESCADOR.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Playa El Pescador, Necoclí, Antioquia, Colombia",
-    "operator": "Municipio de Necoclí / pescadores y comercios",
     "copy": {
       "es": {
         "name": "Playa El Pescador",
@@ -1007,7 +1032,8 @@
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Desde el acceso urbano, busca el tramo donde el pueblo queda más cerca de la arena. Observa la playa desde un lateral si coincides con una actividad musical o de pesca."
+        "visitTip": "Desde el acceso urbano, busca el tramo donde el pueblo queda más cerca de la arena. Observa la playa desde un lateral si coincides con una actividad musical o de pesca.",
+        "management": "Municipio de Necoclí / pescadores y comercios"
       },
       "en": {
         "name": "El Pescador Beach",
@@ -1028,7 +1054,8 @@
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "From the town access, find the stretch where buildings come closest to the sand. Watch from one side if a music event or fishing activity is underway."
+        "visitTip": "From the town access, find the stretch where buildings come closest to the sand. Watch from one side if a music event or fishing activity is underway.",
+        "management": "Necoclí municipality, fishers and local businesses"
       },
       "zh": {
         "name": "渔人海滩",
@@ -1049,7 +1076,8 @@
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "从城区入口找房屋最靠近沙滩的一段。遇到音乐活动或渔民作业时，站到一旁观察。"
+        "visitTip": "从城区入口找房屋最靠近沙滩的一段。遇到音乐活动或渔民作业时，站到一旁观察。",
+        "management": "内科克利市政府、当地渔民与商家"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1061,7 +1089,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/PLAYA%20EL%20TU%E2%80%8BRISTA.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Playa El Turista, Necoclí, Antioquia, Colombia",
-    "operator": "Alcaldía de Necoclí / prestadores de playa",
     "copy": {
       "es": {
         "name": "Playa El Turista",
@@ -1082,7 +1109,8 @@
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Baja desde una calle con acceso público y localiza un punto reconocible para el regreso. En el camino hacia la arena, fíjate en cómo los murales anuncian la llegada al golfo."
+        "visitTip": "Baja desde una calle con acceso público y localiza un punto reconocible para el regreso. En el camino hacia la arena, fíjate en cómo los murales anuncian la llegada al golfo.",
+        "management": "Alcaldía de Necoclí / prestadores de playa"
       },
       "en": {
         "name": "El Turista Beach",
@@ -1103,7 +1131,8 @@
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "Take a public approach from town and pick a landmark for your return. As you reach the sand, look for the murals that mark the approach to the gulf."
+        "visitTip": "Take a public approach from town and pick a landmark for your return. As you reach the sand, look for the murals that mark the approach to the gulf.",
+        "management": "Necoclí municipal government and beach service providers"
       },
       "zh": {
         "name": "内科克利游客海滩",
@@ -1124,7 +1153,8 @@
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "经城区公共入口走到海边，记住一个回程地标。靠近沙滩时，留意通往海湾的街口墙画。"
+        "visitTip": "经城区公共入口走到海边，记住一个回程地标。靠近沙滩时，留意通往海湾的街口墙画。",
+        "management": "内科克利市政府与海滩服务商"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1136,7 +1166,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/PLAYA%20LA%20PRIMAVERA.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Playa La Primavera, Necoclí, Antioquia, Colombia",
-    "operator": "Alcaldía de Necoclí",
     "copy": {
       "es": {
         "name": "Playa La Primavera",
@@ -1157,7 +1186,8 @@
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Haz una caminata corta por la franja seca. Un encuadre bajo desde arena firme deja ver los tonos grises y beige junto con la línea de pleamar."
+        "visitTip": "Haz una caminata corta por la franja seca. Un encuadre bajo desde arena firme deja ver los tonos grises y beige junto con la línea de pleamar.",
+        "management": "Alcaldía de Necoclí"
       },
       "en": {
         "name": "La Primavera Beach",
@@ -1178,7 +1208,8 @@
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "Take a short walk along the dry sand. A low angle from firm sand shows the grey and beige tones beside the high-water line."
+        "visitTip": "Take a short walk along the dry sand. A low angle from firm sand shows the grey and beige tones beside the high-water line.",
+        "management": "Necoclí municipal government"
       },
       "zh": {
         "name": "拉普里马韦拉海滩",
@@ -1199,7 +1230,8 @@
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "沿干沙走一小段。从稳固的沙面用低机位拍摄，可以把灰色、米色沙层和高潮线一起拍下来。"
+        "visitTip": "沿干沙走一小段。从稳固的沙面用低机位拍摄，可以把灰色、米色沙层和高潮线一起拍下来。",
+        "management": "内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1211,7 +1243,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/PLAYA%20RURAL%20%E2%80%8B%E2%80%8BEL%20T%E2%80%8B%E2%80%8BO%E2%80%8BTUMO.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Playa rural El Totumo, Necoclí, Antioquia, Colombia",
-    "operator": "Corregimiento El Totumo / municipio de Necoclí",
     "copy": {
       "es": {
         "name": "Playa rural El Totumo",
@@ -1232,7 +1263,8 @@
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Pide el descenso en el poblado de El Totumo. En la playa, mira hacia Caimán Nuevo para distinguir la vegetación del estuario y organiza el regreso desde el mismo acceso."
+        "visitTip": "Pide el descenso en el poblado de El Totumo. En la playa, mira hacia Caimán Nuevo para distinguir la vegetación del estuario y organiza el regreso desde el mismo acceso.",
+        "management": "Corregimiento El Totumo / municipio de Necoclí"
       },
       "en": {
         "name": "El Totumo Village Beach",
@@ -1253,7 +1285,8 @@
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "Ask to be dropped at El Totumo village. On the beach, look toward Caimán Nuevo for the estuary vegetation, then return by the same access."
+        "visitTip": "Ask to be dropped at El Totumo village. On the beach, look toward Caimán Nuevo for the estuary vegetation, then return by the same access.",
+        "management": "El Totumo district and Necoclí municipality"
       },
       "zh": {
         "name": "埃尔托图莫乡村海滩",
@@ -1274,7 +1307,8 @@
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "乘车时告知司机在托图莫村下车。到海滩后朝凯曼努埃沃河口看，辨认河口植被，回程走同一个入口。"
+        "visitTip": "乘车时告知司机在托图莫村下车。到海滩后朝凯曼努埃沃河口看，辨认河口植被，回程走同一个入口。",
+        "management": "埃尔托图莫乡区与内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1286,7 +1320,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/PublishingImages/Paginas/Sitios-de-Interes/PLAYA%20MULATOS.png",
     "town": "Necoclí, Antioquia",
     "map": "Playa de Mulatos, Necoclí, Antioquia, Colombia",
-    "operator": "Corregimiento Mulatos / municipio de Necoclí",
     "copy": {
       "es": {
         "name": "Playa de Mulatos",
@@ -1307,7 +1340,8 @@
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Empieza desde el acceso del poblado y pregunta allí por el regreso. Si hay faena en la playa, deja libre el tramo que ocupan redes y aparejos y camina por la arena más despejada."
+        "visitTip": "Empieza desde el acceso del poblado y pregunta allí por el regreso. Si hay faena en la playa, deja libre el tramo que ocupan redes y aparejos y camina por la arena más despejada.",
+        "management": "Corregimiento Mulatos / municipio de Necoclí"
       },
       "en": {
         "name": "Mulatos Fishing Beach",
@@ -1328,7 +1362,8 @@
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "Start from the village access and ask there about transport back. If fishing is underway, give nets and gear room and walk on the clearer sand."
+        "visitTip": "Start from the village access and ask there about transport back. If fishing is underway, give nets and gear room and walk on the clearer sand.",
+        "management": "Mulatos district and Necoclí municipality"
       },
       "zh": {
         "name": "穆拉托斯渔村海滩",
@@ -1349,7 +1384,8 @@
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "从村里的入口进入，先问清回程交通。遇到渔民作业时，避开铺着渔网和渔具的岸段，沿较空旷的沙地走。"
+        "visitTip": "从村里的入口进入，先问清回程交通。遇到渔民作业时，避开铺着渔网和渔具的岸段，沿较空旷的沙地走。",
+        "management": "穆拉托斯乡区与内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1361,7 +1397,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/InventarioTuristico/PLAYA%20SAN%20SEBASTIAN%20NECOCLI.png",
     "town": "Necoclí, Antioquia",
     "map": "Playa de San Sebastián, Necoclí, Antioquia, Colombia",
-    "operator": "Vereda San Sebastián / municipio de Necoclí",
     "copy": {
       "es": {
         "name": "Playa de San Sebastián",
@@ -1382,7 +1417,8 @@
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
         "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
-        "visitTip": "Usa la formación natural como referencia para orientarte. Desde la arena firme, toma una vista que incluya la línea de costa a ambos lados del espolón."
+        "visitTip": "Usa la formación natural como referencia para orientarte. Desde la arena firme, toma una vista que incluya la línea de costa a ambos lados del espolón.",
+        "management": "Vereda San Sebastián / municipio de Necoclí"
       },
       "en": {
         "name": "San Sebastián Beach",
@@ -1403,7 +1439,8 @@
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
         "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
-        "visitTip": "Use the natural projection as a landmark. From firm sand, frame the shoreline on both sides of it."
+        "visitTip": "Use the natural projection as a landmark. From firm sand, frame the shoreline on both sides of it.",
+        "management": "San Sebastián rural community and Necoclí municipality"
       },
       "zh": {
         "name": "圣塞巴斯蒂安海滩",
@@ -1424,7 +1461,8 @@
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
         "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
-        "visitTip": "把天然岬状地形当作方位参照。站在稳固沙地上，拍下它两侧的海岸线。"
+        "visitTip": "把天然岬状地形当作方位参照。站在稳固沙地上，拍下它两侧的海岸线。",
+        "management": "圣塞瓦斯蒂安村与内科克利市政府"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1436,7 +1474,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/RIO%20NE%E2%80%8B%E2%80%8B%E2%80%8BCOCLI.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Río Necoclí, Necoclí, Antioquia, Colombia",
-    "operator": "Vereda Río Necoclí / CORPOURABA",
     "copy": {
       "es": {
         "name": "Río Necoclí",
@@ -1457,7 +1494,8 @@
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
         "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
-        "visitTip": "Observa primero la sombra bajo las raíces y después el agua clara hacia el golfo. Para fotografiar aves desde tierra, escoge un punto fijo y espera con el zoom preparado."
+        "visitTip": "Observa primero la sombra bajo las raíces y después el agua clara hacia el golfo. Para fotografiar aves desde tierra, escoge un punto fijo y espera con el zoom preparado.",
+        "management": "Vereda Río Necoclí / CORPOURABA"
       },
       "en": {
         "name": "Necoclí River Mouth",
@@ -1478,7 +1516,8 @@
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
         "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
-        "visitTip": "Look first into the shade below the roots, then out toward the brighter gulf. For bird photographs from land, pick one vantage point and wait with your zoom ready."
+        "visitTip": "Look first into the shade below the roots, then out toward the brighter gulf. For bird photographs from land, pick one vantage point and wait with your zoom ready.",
+        "management": "Río Necoclí rural community and CORPOURABA"
       },
       "zh": {
         "name": "内科克利河口",
@@ -1499,7 +1538,8 @@
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
         "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
-        "visitTip": "先看根系下的阴影，再看朝向海湾的明亮水面。想在陆地上拍鸟，可选定一个机位，用变焦等待鸟出现。"
+        "visitTip": "先看根系下的阴影，再看朝向海湾的明亮水面。想在陆地上拍鸟，可选定一个机位，用变焦等待鸟出现。",
+        "management": "内科克利河村与乌拉瓦区域自治管理机构（CORPOURABA）"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1511,7 +1551,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/VOLC%E2%80%8B%E2%80%8B%C3%81N%E2%80%8B%E2%80%8B%20DE%20LO%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BDO%E2%80%8B%E2%80%8B%20EL%20CARLOS.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Volcán de lodo El Carlos, Necoclí, Antioquia, Colombia",
-    "operator": "Vereda El Carlos, Necoclí",
     "copy": {
       "es": {
         "name": "Volcán de lodo El Carlos",
@@ -1532,7 +1571,8 @@
         "kind": "Volcán de lodo",
         "hours": "Confirma con el responsable del acceso si la zona de observación está habilitada ese día, antes de viajar.",
         "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible.",
-        "visitTip": "Separa esta parada de la visita a la colección arqueológica. Al llegar al cráter, usa un punto firme para observar el borde bajo y su relación con las lomas vecinas."
+        "visitTip": "Separa esta parada de la visita a la colección arqueológica. Al llegar al cráter, usa un punto firme para observar el borde bajo y su relación con las lomas vecinas.",
+        "management": "Vereda El Carlos, Necoclí"
       },
       "en": {
         "name": "El Carlos Mud Volcano",
@@ -1553,7 +1593,8 @@
         "kind": "Mud volcano",
         "hours": "Before travelling, ask the access contact whether the viewing area is open that day.",
         "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered.",
-        "visitTip": "Plan this separately from the archaeological collection. At the crater, find firm ground to look at its low rim against the surrounding hills."
+        "visitTip": "Plan this separately from the archaeological collection. At the crater, find firm ground to look at its low rim against the surrounding hills.",
+        "management": "El Carlos rural community, Necoclí"
       },
       "zh": {
         "name": "埃尔卡洛斯泥火山",
@@ -1574,7 +1615,8 @@
         "kind": "泥火山",
         "hours": "动身前询问入口管理方，当天是否开放观察区域。",
         "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。",
-        "visitTip": "把泥火山和考古展馆分成两站。走到火山口附近后，在结实地面上观察低矮的火山口边缘与周边山丘。"
+        "visitTip": "把泥火山和考古展馆分成两站。走到火山口附近后，在结实地面上观察低矮的火山口边缘与周边山丘。",
+        "management": "内科克利埃尔卡洛斯村"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1586,7 +1628,6 @@
     "imageSource": "https://necocli-antioquia.gov.co/MiMunicipio/SitiosInteres/VOLC%C3%81N%20DE%20LOD%E2%80%8B%E2%80%8B%E2%80%8B%E2%80%8BO%20VIRGEN%20DEL%20COBRE.jpg",
     "town": "Necoclí, Antioquia",
     "map": "Volcán de lodo Virgen del Cobre, Necoclí, Antioquia, Colombia",
-    "operator": "Hacienda Virgen del Cobre",
     "copy": {
       "es": {
         "name": "Volcán de lodo Virgen del Cobre",
@@ -1607,7 +1648,8 @@
         "kind": "Acceso por propiedad rural",
         "hours": "Acuerda una hora con la propiedad antes de salir. La luz de día no implica que el portón esté abierto.",
         "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar.",
-        "visitTip": "Pregunta en la hacienda por el recorrido autorizado y el punto de regreso. Al llegar, encuadra la pequeña boca de lodo con parte del paisaje rural alrededor."
+        "visitTip": "Pregunta en la hacienda por el recorrido autorizado y el punto de regreso. Al llegar, encuadra la pequeña boca de lodo con parte del paisaje rural alrededor.",
+        "management": "Hacienda Virgen del Cobre"
       },
       "en": {
         "name": "Virgen del Cobre Mud Volcano",
@@ -1628,7 +1670,8 @@
         "kind": "Rural property visit",
         "hours": "Agree a time with the landholder before setting out. Daylight does not guarantee an open gate.",
         "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering.",
-        "visitTip": "Ask the hacienda which walking route is open and where to turn back. At the crater, frame the small mud vent against its rural surroundings."
+        "visitTip": "Ask the hacienda which walking route is open and where to turn back. At the crater, frame the small mud vent against its rural surroundings.",
+        "management": "Virgen del Cobre estate"
       },
       "zh": {
         "name": "科布雷圣母泥火山",
@@ -1649,7 +1692,8 @@
         "kind": "乡村私人土地参观",
         "hours": "出发前与土地管理方约好时间，不能仅凭天色判断大门是否开放。",
         "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。",
-        "visitTip": "先向庄园询问开放的步行线路及折返点。到达后把小型泥口和周围乡间景观一起拍进去。"
+        "visitTip": "先向庄园询问开放的步行线路及折返点。到达后把小型泥口和周围乡间景观一起拍进去。",
+        "management": "铜圣母庄园"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1661,7 +1705,6 @@
     "imageSource": "https://www.monteria.gov.co/info/monteria_bco/media/galeria347.jpg",
     "town": "Montería, Córdoba",
     "map": "Ronda del Sinú, Montería, Córdoba, Colombia",
-    "operator": "Alcaldía de Montería",
     "copy": {
       "es": {
         "name": "Ronda del Sinú",
@@ -1682,7 +1725,8 @@
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
         "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
-        "visitTip": "Empieza por el tramo de la Avenida Primera y busca el Damasco. Desde allí, alterna una mirada al río con otra a la arboleda para entender el antiguo corredor fluvial y el paseo actual."
+        "visitTip": "Empieza por el tramo de la Avenida Primera y busca el Damasco. Desde allí, alterna una mirada al río con otra a la arboleda para entender el antiguo corredor fluvial y el paseo actual.",
+        "management": "Alcaldía de Montería"
       },
       "en": {
         "name": "Sinú Riverside Promenade",
@@ -1703,7 +1747,8 @@
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
         "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
-        "visitTip": "Start on Avenida Primera and find the Damasco monument. Look out at the river, then back at the trees to connect the old transport corridor with today’s promenade."
+        "visitTip": "Start on Avenida Primera and find the Damasco monument. Look out at the river, then back at the trees to connect the old transport corridor with today’s promenade.",
+        "management": "Montería municipal government"
       },
       "zh": {
         "name": "锡努河滨步道",
@@ -1724,7 +1769,8 @@
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
         "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
-        "visitTip": "从第一大道的河滨段出发，找到达马斯科纪念物。先看锡努河，再回望树荫步道，比较昔日的河运通道与今天的公共空间。"
+        "visitTip": "从第一大道的河滨段出发，找到达马斯科纪念物。先看锡努河，再回望树荫步道，比较昔日的河运通道与今天的公共空间。",
+        "management": "蒙特里亚市政府"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1736,7 +1782,6 @@
     "imageSource": "https://www.monteria.gov.co/info/monteria_bco/media/galeria340.jpg",
     "town": "Montería, Córdoba",
     "map": "Planchón del Sinú, Montería, Córdoba, Colombia",
-    "operator": "Operadores de planchón, Montería",
     "copy": {
       "es": {
         "name": "Embarcaderos de planchones del Sinú",
@@ -1757,7 +1802,8 @@
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
         "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
-        "visitTip": "Antes de abordar, observa una maniobra completa desde el punto de espera. Fíjate en cómo se alinean plataforma y rampa para el descenso de los pasajeros."
+        "visitTip": "Antes de abordar, observa una maniobra completa desde el punto de espera. Fíjate en cómo se alinean plataforma y rampa para el descenso de los pasajeros.",
+        "management": "Operadores de planchón, Montería"
       },
       "en": {
         "name": "Sinú River Ferry Landings",
@@ -1778,7 +1824,8 @@
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
         "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
-        "visitTip": "Before boarding, watch a full docking manoeuvre from the waiting area. Notice how the platform lines up with the landing for passengers to step off."
+        "visitTip": "Before boarding, watch a full docking manoeuvre from the waiting area. Notice how the platform lines up with the landing for passengers to step off.",
+        "management": "Montería river ferry operators"
       },
       "zh": {
         "name": "锡努河平板渡船码头",
@@ -1799,7 +1846,8 @@
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
         "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
-        "visitTip": "登船前先在等候区观察一次完整靠岸过程，看平台如何对准坡道，让乘客下船。"
+        "visitTip": "登船前先在等候区观察一次完整靠岸过程，看平台如何对准坡道，让乘客下船。",
+        "management": "蒙特里亚锡努河渡船经营方"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1811,7 +1859,6 @@
     "imageSource": "https://www.monteria.gov.co/info/monteria_bco/media/galeria343.jpg",
     "town": "Montería, Córdoba",
     "map": "Pasaje del Sol, Montería, Córdoba, Colombia",
-    "operator": "Comercios del Pasaje del Sol / Montería",
     "copy": {
       "es": {
         "name": "Pasaje del Sol",
@@ -1832,7 +1879,8 @@
         "kind": "Zona de restauración y música",
         "hours": "Comprueba el programa del local elegido y la hora de cierre; los negocios no comparten cartelera.",
         "fees": "Consulta carta, consumo mínimo y entrada antes de pedir mesa en el local.",
-        "visitTip": "Recorre todo el pasaje antes de elegir mesa. Desde la acera, distingue los locales orientados a cenar de los que centran la visita en música o baile."
+        "visitTip": "Recorre todo el pasaje antes de elegir mesa. Desde la acera, distingue los locales orientados a cenar de los que centran la visita en música o baile.",
+        "management": "Comercios del Pasaje del Sol / Montería"
       },
       "en": {
         "name": "Pasaje del Sol Dining Quarter",
@@ -1853,7 +1901,8 @@
         "kind": "Dining and music district",
         "hours": "Check the chosen venue’s programme and closing time. Each business has its own schedule.",
         "fees": "Check menu prices, any minimum spend and admission before taking a table.",
-        "visitTip": "Walk the full stretch before choosing a table. From the pavement, distinguish venues set up for dinner from those focused on music or dancing."
+        "visitTip": "Walk the full stretch before choosing a table. From the pavement, distinguish venues set up for dinner from those focused on music or dancing.",
+        "management": "Pasaje del Sol businesses and Montería municipality"
       },
       "zh": {
         "name": "太阳巷餐饮街区",
@@ -1874,7 +1923,8 @@
         "kind": "餐饮音乐街区",
         "hours": "按选定店家查询节目和打烊时间，各场地独立安排。",
         "fees": "入座前查菜单、最低消费与可能的入场费。",
-        "visitTip": "先走完这段街区再选店。从人行道观察哪些店适合坐下吃饭，哪些以音乐或跳舞为主。"
+        "visitTip": "先走完这段街区再选店。从人行道观察哪些店适合坐下吃饭，哪些以音乐或跳舞为主。",
+        "management": "太阳巷商家与蒙特里亚市政府"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1886,7 +1936,6 @@
     "imageSource": "https://colombia.travel/sites/default/files/styles/imagen_350x350/public/actividades/3_catedral_de_santa_cruz_de_lorica.jpg.webp?itok=775W-xuv",
     "town": "Santa Cruz de Lorica, Córdoba",
     "map": "Catedral de Santa Cruz de Lorica, Santa Cruz de Lorica, Córdoba, Colombia",
-    "operator": "Parroquia de Santa Cruz de Lorica",
     "copy": {
       "es": {
         "name": "Catedral de Santa Cruz de Lorica",
@@ -1907,7 +1956,8 @@
         "kind": "Iglesia católica",
         "hours": "Pregunta por las misas y el acceso para visitas. La plaza exterior puede recorrerse aun cuando el templo esté cerrado.",
         "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior.",
-        "visitTip": "Cruza la plaza para ver juntas las torres y las fachadas comerciales. Después, acércate al templo y continúa hacia el mercado para seguir el vínculo entre plaza y río."
+        "visitTip": "Cruza la plaza para ver juntas las torres y las fachadas comerciales. Después, acércate al templo y continúa hacia el mercado para seguir el vínculo entre plaza y río.",
+        "management": "Parroquia de Santa Cruz de Lorica"
       },
       "en": {
         "name": "Santa Cruz Cathedral, Lorica",
@@ -1928,7 +1978,8 @@
         "kind": "Catholic church",
         "hours": "Ask about Mass and visitor access. The outside square can be visited while the church is closed.",
         "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside.",
-        "visitTip": "Cross the square to see the towers and commercial façades together. Then approach the church and continue toward the market to follow the link between square and river."
+        "visitTip": "Cross the square to see the towers and commercial façades together. Then approach the church and continue toward the market to follow the link between square and river.",
+        "management": "Santa Cruz de Lorica Parish"
       },
       "zh": {
         "name": "洛里卡圣十字主教座堂",
@@ -1949,7 +2000,8 @@
         "kind": "天主教堂",
         "hours": "先问弥撒与参观时间；即使教堂关门，仍可留在外部广场欣赏立面。",
         "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。",
-        "visitTip": "穿过广场，取一个能同时看见教堂双塔和商铺立面的位置。走近教堂后再去市场，沿途留意广场与河岸怎样相接。"
+        "visitTip": "穿过广场，取一个能同时看见教堂双塔和商铺立面的位置。走近教堂后再去市场，沿途留意广场与河岸怎样相接。",
+        "management": "圣克鲁斯德洛里卡堂区"
       }
     },
     "credit": "Colombia Travel",
@@ -1962,7 +2014,6 @@
     "credit": "ACTIVA, Antioquia",
     "town": "Arboletes, Antioquia",
     "map": "Volcán de lodo de Arboletes, Arboletes, Antioquia, Colombia",
-    "operator": "ACTIVA / municipio de Arboletes",
     "copy": {
       "es": {
         "name": "Volcán de lodo de Arboletes",
@@ -1983,7 +2034,8 @@
         "kind": "Volcán de lodo",
         "hours": "Confirma con el responsable del acceso si la zona de observación está habilitada ese día, antes de viajar.",
         "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible.",
-        "visitTip": "Busca una vista que incluya el relieve del cráter y la línea de costa. Si el acceso al parque está restringido, usa únicamente el punto de observación habilitado que indiquen los responsables."
+        "visitTip": "Busca una vista que incluya el relieve del cráter y la línea de costa. Si el acceso al parque está restringido, usa únicamente el punto de observación habilitado que indiquen los responsables.",
+        "management": "ACTIVA / municipio de Arboletes"
       },
       "en": {
         "name": "Arboletes Mud Volcano",
@@ -2004,7 +2056,8 @@
         "kind": "Mud volcano",
         "hours": "Before travelling, ask the access contact whether the viewing area is open that day.",
         "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered.",
-        "visitTip": "Look for a view that includes the crater’s relief and the coastline. If the park’s access is restricted, use only the viewing area designated by the site team."
+        "visitTip": "Look for a view that includes the crater’s relief and the coastline. If the park’s access is restricted, use only the viewing area designated by the site team.",
+        "management": "ACTIVA and Arboletes municipality"
       },
       "zh": {
         "name": "阿沃莱特斯泥火山",
@@ -2025,7 +2078,8 @@
         "kind": "泥火山",
         "hours": "动身前询问入口管理方，当天是否开放观察区域。",
         "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。",
-        "visitTip": "找能同时看见火山口地势与海岸线的角度。园区限制进入时，只从工作人员标示的开放观景区观看。"
+        "visitTip": "找能同时看见火山口地势与海岸线的角度。园区限制进入时，只从工作人员标示的开放观景区观看。",
+        "management": "ACTIVA 与阿沃莱特斯市政府"
       }
     },
     "duration": "30–60"
@@ -2037,7 +2091,6 @@
     "credit": "Riviera del Sol",
     "town": "Arboletes, Antioquia",
     "map": "Castillo Riviera del Sol, Arboletes, Antioquia, Colombia",
-    "operator": "Riviera del Sol",
     "copy": {
       "es": {
         "name": "Castillo Riviera del Sol",
@@ -2058,7 +2111,8 @@
         "kind": "Complejo de ocio privado",
         "hours": "Consulta en recepción los horarios específicos de piscina, atracciones y hotel para la fecha elegida.",
         "fees": "Pide una cotización que indique alojamiento, entradas al parque y servicios incluidos para cada persona.",
-        "visitTip": "Desde la recepción, ubica primero el recorrido hacia las piscinas y los puntos de encuentro del grupo. Deja la foto de las torres para un espacio común donde puedas encuadrarlas completas."
+        "visitTip": "Desde la recepción, ubica primero el recorrido hacia las piscinas y los puntos de encuentro del grupo. Deja la foto de las torres para un espacio común donde puedas encuadrarlas completas.",
+        "management": "Riviera del Sol"
       },
       "en": {
         "name": "Riviera del Sol Castle Resort",
@@ -2079,7 +2133,8 @@
         "kind": "Private leisure resort",
         "hours": "Ask reception for the pool, rides and hotel hours on your chosen date.",
         "fees": "Ask for an itemised quote covering lodging, park admission and included services per person.",
-        "visitTip": "From reception, locate the swimming-pool route and agree on meeting points for your group. Photograph the towers from a common area where they fit in the frame."
+        "visitTip": "From reception, locate the swimming-pool route and agree on meeting points for your group. Photograph the towers from a common area where they fit in the frame.",
+        "management": "Riviera del Sol"
       },
       "zh": {
         "name": "太阳里维埃拉城堡度假区",
@@ -2100,7 +2155,8 @@
         "kind": "私人度假设施",
         "hours": "向接待处查所选日期的泳池、游乐设施及酒店各自的服务时段。",
         "fees": "请索取逐项报价，列明每人的住宿、水上乐园门票与所含服务。",
-        "visitTip": "从接待处先辨认通往泳池的路线，并约好同行者的会合点。在能看见塔楼全貌的公共区域拍照。"
+        "visitTip": "从接待处先辨认通往泳池的路线，并约好同行者的会合点。在能看见塔楼全貌的公共区域拍照。",
+        "management": "太阳里维埃拉度假区"
       }
     },
     "duration": "90–180"
@@ -2112,7 +2168,6 @@
     "credit": "Muelle El Waffe · Alicia Reyes",
     "town": "Turbo, Antioquia",
     "map": "Muelle El Waffe, Turbo, Antioquia, Colombia",
-    "operator": "Distrito de Turbo / operadores de transporte",
     "copy": {
       "es": {
         "name": "Turbo y el muelle El Waffe",
@@ -2133,7 +2188,8 @@
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
         "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
-        "visitTip": "Empieza por el lado de tierra de El Waffe. Separa la visita al mercado de la observación del embarcadero para poder detenerte sin interrumpir el movimiento de personas y carga."
+        "visitTip": "Empieza por el lado de tierra de El Waffe. Separa la visita al mercado de la observación del embarcadero para poder detenerte sin interrumpir el movimiento de personas y carga.",
+        "management": "Distrito de Turbo / operadores de transporte"
       },
       "en": {
         "name": "Turbo and El Waffe Waterfront",
@@ -2154,7 +2210,8 @@
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
         "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
-        "visitTip": "Start on the land side of El Waffe. Visit the market and watch the landing as separate stops so you can pause away from passengers and cargo."
+        "visitTip": "Start on the land side of El Waffe. Visit the market and watch the landing as separate stops so you can pause away from passengers and cargo.",
+        "management": "Turbo district government and transport operators"
       },
       "zh": {
         "name": "图尔博与埃尔瓦费码头",
@@ -2175,7 +2232,8 @@
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
         "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
-        "visitTip": "从埃尔瓦费靠陆地的一侧出发，把逛市场和看码头分成两站，停留时给上下船乘客和货物留出空间。"
+        "visitTip": "从埃尔瓦费靠陆地的一侧出发，把逛市场和看码头分成两站，停留时给上下船乘客和货物留出空间。",
+        "management": "图尔博区政府与运输经营方"
       }
     },
     "duration": "30–45"
@@ -2187,7 +2245,6 @@
     "credit": "Bocas del Atrato · Jorge Luis Rocha",
     "town": "Turbo, Antioquia",
     "map": "Bocas del Atrato, Turbo, Antioquia, Colombia",
-    "operator": "DIMAR / autoridades ambientales regionales",
     "copy": {
       "es": {
         "name": "Golfo de Urabá",
@@ -2208,7 +2265,8 @@
         "kind": "Golfo y estuario",
         "hours": "Observa desde la costa con luz de día. Las salidas al delta tienen horas independientes que confirma el operador.",
         "fees": "Ver el golfo desde el malecón es independiente de contratar una lancha. Solicita precio de ida y vuelta para el delta.",
-        "visitTip": "Para una primera visita, observa el golfo desde un tramo público de la ribera oriental. Si tu plan incluye Bocas del Atrato, pregunta por un itinerario que indique expresamente la desembocadura."
+        "visitTip": "Para una primera visita, observa el golfo desde un tramo público de la ribera oriental. Si tu plan incluye Bocas del Atrato, pregunta por un itinerario que indique expresamente la desembocadura.",
+        "management": "DIMAR / autoridades ambientales regionales"
       },
       "en": {
         "name": "Gulf of Urabá",
@@ -2229,7 +2287,8 @@
         "kind": "Gulf and estuary",
         "hours": "Visit the coast in daylight. The operator confirms separate departures for delta excursions.",
         "fees": "Looking across the gulf from the promenade is separate from chartering a boat. Get a return quote for the delta.",
-        "visitTip": "For a first visit, look across the gulf from a public stretch of its east shore. If you want to see Bocas del Atrato, look for a boat itinerary that names the river mouth explicitly."
+        "visitTip": "For a first visit, look across the gulf from a public stretch of its east shore. If you want to see Bocas del Atrato, look for a boat itinerary that names the river mouth explicitly.",
+        "management": "DIMAR and regional environmental authorities"
       },
       "zh": {
         "name": "乌拉巴湾",
@@ -2250,7 +2309,8 @@
         "kind": "海湾与河口",
         "hours": "白天从岸上观景；前往三角洲的船班由运营方另行确认。",
         "fees": "步道观海与包船无关；如去三角洲，请提前查往返船费。",
-        "visitTip": "初次到访，可先从东岸的公共岸段看海湾。若专程去阿特拉托河口，选船时核对行程是否明确写到河口。"
+        "visitTip": "初次到访，可先从东岸的公共岸段看海湾。若专程去阿特拉托河口，选船时核对行程是否明确写到河口。",
+        "management": "哥伦比亚海事总局（DIMAR）与区域环境机构"
       }
     },
     "duration": "30–45"
@@ -2262,7 +2322,6 @@
     "credit": "Alcaldía de Montería",
     "town": "Montería, Córdoba",
     "map": "Centro histórico de Montería, Córdoba, Colombia",
-    "operator": "Alcaldía de Montería",
     "copy": {
       "es": {
         "name": "Montería",
@@ -2283,7 +2342,8 @@
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
         "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
-        "visitTip": "Reserva el centro para la segunda parte del trayecto desde la terminal o el aeropuerto. Camina primero por la plaza de la catedral y termina con el río a la vista desde la Avenida Primera."
+        "visitTip": "Reserva el centro para la segunda parte del trayecto desde la terminal o el aeropuerto. Camina primero por la plaza de la catedral y termina con el río a la vista desde la Avenida Primera.",
+        "management": "Alcaldía de Montería"
       },
       "en": {
         "name": "Montería on the Sinú",
@@ -2304,7 +2364,8 @@
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
         "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
-        "visitTip": "Make the city centre your next leg after the bus terminal or airport. Walk through the cathedral square first and finish with the river in view from Avenida Primera."
+        "visitTip": "Make the city centre your next leg after the bus terminal or airport. Walk through the cathedral square first and finish with the river in view from Avenida Primera.",
+        "management": "Montería municipal government"
       },
       "zh": {
         "name": "锡努河畔的蒙特里亚",
@@ -2325,7 +2386,8 @@
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
         "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
-        "visitTip": "从客运站或机场到达后，把市中心安排为下一段。先走主教座堂前的广场，再到第一大道以锡努河景收尾。"
+        "visitTip": "从客运站或机场到达后，把市中心安排为下一段。先走主教座堂前的广场，再到第一大道以锡努河景收尾。",
+        "management": "蒙特里亚市政府"
       }
     },
     "duration": "60–90"
@@ -2334,7 +2396,6 @@
     "slug": "mercado-publico-de-lorica",
     "town": "Santa Cruz de Lorica, Córdoba",
     "map": "Mercado Público de Lorica, Santa Cruz de Lorica, Córdoba, Colombia",
-    "operator": "Plaza de Mercado de Lorica",
     "duration": "35–60",
     "source": "https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/BICNAL-LICBIC/LISTA-DE-BIENES-DECLARADOS-BIEN-DE-INTER%C3%89S-CULTURAL-DEL-%C3%81MBITO-NACIONAL_octubre_2024.pdf#page=36",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Mercado_de_lorica.jpg",
@@ -2360,7 +2421,8 @@
           "Costado del río Sinú"
         ],
         "visitTip": "Prueba dos encuadres: uno oblicuo desde la plaza para las arcadas y otro desde el corredor que mira al Sinú. Deja para la vuelta la parada para comer.",
-        "historyDetail": "Para leer el edificio, fíjate en cómo la galería da sombra a la actividad comercial sin cortar su conexión con la plaza. La perspectiva desde la ribera muestra la segunda cara del mercado."
+        "historyDetail": "Para leer el edificio, fíjate en cómo la galería da sombra a la actividad comercial sin cortar su conexión con la plaza. La perspectiva desde la ribera muestra la segunda cara del mercado.",
+        "management": "Plaza de Mercado de Lorica"
       },
       "en": {
         "name": "Santa Cruz de Lorica Public Market",
@@ -2382,7 +2444,8 @@
           "Sinú river side"
         ],
         "visitTip": "Try two angles: an oblique view of the arches from the square and a view from the river-facing corridor. Save your meal stop for the return through the market.",
-        "historyDetail": "To read the building, notice how the covered gallery shades trade while keeping it connected to the square. The riverbank shows a second face of the market."
+        "historyDetail": "To read the building, notice how the covered gallery shades trade while keeping it connected to the square. The riverbank shows a second face of the market.",
+        "management": "Lorica Public Market"
       },
       "zh": {
         "name": "圣克鲁斯德洛里卡公共市场",
@@ -2404,7 +2467,8 @@
           "锡努河一侧"
         ],
         "visitTip": "可以拍两个角度：从广场斜拍连续拱廊，再从朝向锡努河的一侧向外取景。回到摊位区时再坐下用餐。",
-        "historyDetail": "看建筑时，留意带顶的拱廊如何为交易遮阳，同时保持与广场相通。绕到河岸，还能看到市场朝河的一面。"
+        "historyDetail": "看建筑时，留意带顶的拱廊如何为交易遮阳，同时保持与广场相通。绕到河岸，还能看到市场朝河的一面。",
+        "management": "洛里卡公共市场"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2413,7 +2477,6 @@
     "slug": "catedral-san-jeronimo",
     "town": "Montería, Córdoba",
     "map": "Catedral San Jerónimo de Montería, Montería, Córdoba, Colombia",
-    "operator": "Diócesis de Montería",
     "duration": "20–35",
     "source": "https://colombia.travel/es/monteria",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Fachada_frontal_Catedral_San_Jerónimo_de_Montería.jpg",
@@ -2439,7 +2502,8 @@
           "Salida hacia el centro"
         ],
         "visitTip": "Desde el parque, alinea la portada con el eje de la cámara. Cerca del templo, mira cómo los vanos apuntados contrastan con la composición simétrica de la fachada.",
-        "historyDetail": "La ornamentación concentra la atención en el centro, mientras las torres marcan los extremos de la fachada. Compáralas desde la plaza antes de detenerte en el detalle de la portada."
+        "historyDetail": "La ornamentación concentra la atención en el centro, mientras las torres marcan los extremos de la fachada. Compáralas desde la plaza antes de detenerte en el detalle de la portada.",
+        "management": "Diócesis de Montería"
       },
       "en": {
         "name": "San Jerónimo Cathedral, Montería",
@@ -2461,7 +2525,8 @@
           "Exit towards the town centre"
         ],
         "visitTip": "From the park, line up your camera with the central doorway. Closer to the church, notice how the pointed openings contrast with the façade’s symmetrical layout.",
-        "historyDetail": "Ornament draws the eye towards the centre, while the towers mark the edges of the façade. Compare these from the square before looking closely at the doorway."
+        "historyDetail": "Ornament draws the eye towards the centre, while the towers mark the edges of the façade. Compare these from the square before looking closely at the doorway.",
+        "management": "Diocese of Montería"
       },
       "zh": {
         "name": "蒙特里亚圣赫罗尼莫主教座堂",
@@ -2483,7 +2548,8 @@
           "朝市中心离开"
         ],
         "visitTip": "从公园正对中心门洞构图。走近教堂后，仔细看尖拱开口和整体对称布局的搭配。",
-        "historyDetail": "装饰把视线引向正立面中央，两侧塔楼界定了建筑的轮廓。先从广场看整体比例，再走近观察门洞细部。"
+        "historyDetail": "装饰把视线引向正立面中央，两侧塔楼界定了建筑的轮廓。先从广场看整体比例，再走近观察门洞细部。",
+        "management": "蒙特里亚教区"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2492,7 +2558,6 @@
     "slug": "parque-simon-bolivar-monteria",
     "town": "Montería, Córdoba",
     "map": "Parque Simón Bolívar, centro de Montería, Córdoba, Colombia",
-    "operator": "Alcaldía de Montería",
     "duration": "15–25",
     "source": "https://colombia.travel/es/monteria",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Monteria_13.jpg",
@@ -2517,7 +2582,8 @@
           "Eje frente a la catedral",
           "Salida hacia la Ronda del Sinú"
         ],
-        "visitTip": "Entra por un lado arbolado, cruza el eje de la catedral y vuelve por la sombra. Ese recorrido corto muestra cómo se usan los bancos y senderos en un día corriente."
+        "visitTip": "Entra por un lado arbolado, cruza el eje de la catedral y vuelve por la sombra. Ese recorrido corto muestra cómo se usan los bancos y senderos en un día corriente.",
+        "management": "Alcaldía de Montería"
       },
       "en": {
         "name": "Simón Bolívar Park, Montería",
@@ -2538,7 +2604,8 @@
           "Central axis facing the cathedral",
           "Exit towards the Ronda del Sinú"
         ],
-        "visitTip": "Enter by a tree-lined side, cross the cathedral axis and return through the shade. This short circuit shows how the benches and paths are used on an ordinary day."
+        "visitTip": "Enter by a tree-lined side, cross the cathedral axis and return through the shade. This short circuit shows how the benches and paths are used on an ordinary day.",
+        "management": "Montería municipal government"
       },
       "zh": {
         "name": "蒙特里亚西蒙·玻利瓦尔公园",
@@ -2559,7 +2626,8 @@
           "正对主教座堂的中轴线",
           "朝锡努河滨的出口"
         ],
-        "visitTip": "从树荫较多的一侧进入，横穿正对教堂的中轴，再沿树荫折回。这一小圈能看到长椅、步道在平日的使用情形。"
+        "visitTip": "从树荫较多的一侧进入，横穿正对教堂的中轴，再沿树荫折回。这一小圈能看到长椅、步道在平日的使用情形。",
+        "management": "蒙特里亚市政府"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2568,7 +2636,6 @@
     "slug": "monumento-al-porro",
     "town": "Montería, Córdoba",
     "map": "Monumento al Porro, Glorieta Terminal de Transportes, Montería, Córdoba, Colombia",
-    "operator": "Alcaldía de Montería / Elec (proyecto)",
     "duration": "5–10",
     "source": "https://elheraldoco-elheraldo-prod.web.arc-cdn.net/cordoba/2022/12/31/cordoba-en-monteria-estrenan-monumento-en-homenaje-al-porro-967151/",
     "imageSource": "https://elheraldoco-elheraldo-prod.web.arc-cdn.net/cordoba/2022/12/31/cordoba-en-monteria-estrenan-monumento-en-homenaje-al-porro-967151/",
@@ -2594,7 +2661,8 @@
           "Regreso al acceso de la terminal"
         ],
         "visitTip": "Desde la acera de la terminal, busca un ángulo que separe visualmente a los dos bailarines. Espera a que pase el tráfico para que se aprecien juntos los gestos de ambos.",
-        "historyDetail": "La instalación se presentó a finales de 2022. Su emplazamiento en la terminal convierte el homenaje a la música y el baile cordobeses en una de las primeras imágenes para quien llega por carretera."
+        "historyDetail": "La instalación se presentó a finales de 2022. Su emplazamiento en la terminal convierte el homenaje a la música y el baile cordobeses en una de las primeras imágenes para quien llega por carretera.",
+        "management": "Alcaldía de Montería / Elec (proyecto)"
       },
       "en": {
         "name": "Porro Monument, Montería",
@@ -2616,7 +2684,8 @@
           "Return to the terminal entrance"
         ],
         "visitTip": "From the bus-terminal pavement, find an angle that makes the dancers distinct. Wait for a break in traffic so both figures’ gestures are visible.",
-        "historyDetail": "The installation was unveiled in late 2022. Placing it by the terminal made this tribute to Córdoba’s music and dance one of the first sights for visitors arriving by road."
+        "historyDetail": "The installation was unveiled in late 2022. Placing it by the terminal made this tribute to Córdoba’s music and dance one of the first sights for visitors arriving by road.",
+        "management": "Montería municipal government and Elec (project)"
       },
       "zh": {
         "name": "蒙特里亚波罗舞纪念雕塑",
@@ -2638,7 +2707,8 @@
           "返回客运站入口"
         ],
         "visitTip": "从客运站人行道找一个能把两位舞者轮廓分开的角度。等车流间隙再拍，让两人的手势都能看清。",
-        "historyDetail": "雕塑于 2022 年底亮相。它设在客运站附近，让乘车来访的人一抵达蒙特里亚就能看到这座向科尔多瓦音乐和舞蹈致敬的作品。"
+        "historyDetail": "雕塑于 2022 年底亮相。它设在客运站附近，让乘车来访的人一抵达蒙特里亚就能看到这座向科尔多瓦音乐和舞蹈致敬的作品。",
+        "management": "蒙特里亚市政府与 Elec（项目建设）"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2646,12 +2716,11 @@
   {
     "slug": "playa-juan",
     "town": "Arboletes, Antioquia",
-    "map": "Muelle de Arboletes, Barrio Las Palmeras, Arboletes, Antioquia, Colombia",
-    "operator": "Alcaldía de Arboletes / Gobernación de Antioquia (recuperación litoral)",
+    "map": "Muelle Turístico Flor del Paraíso, Arboletes, Antioquia, Colombia",
     "duration": "30–60",
     "source": "https://www.antioquia.gov.co/index.php/noticias-dagran/gobernacion-de-antioquia-invierte-en-la-recuperacion-de-playas-de-uraba-para-impulsar-el-turismo",
-    "imageSource": "",
-    "credit": "",
+    "imageSource": "https://vivirenelpoblado.com/wp-content/uploads/2023/10/Edicion-865-PDF.pdf#page=21",
+    "credit": "Antioquia es Mágica / Vivir en El Poblado",
     "copy": {
       "es": {
         "name": "Paseo por las costas urbanas de Arboletes",
@@ -2672,7 +2741,9 @@
           "Calles urbanas hacia Mi Remanso",
           "Regreso al centro"
         ],
-        "visitTip": "Empieza por el muelle y usa las calles del pueblo para enlazar con Mi Remanso cuando la orilla no tenga paso. Haz la foto desde un acceso público con vista despejada al litoral."
+        "visitTip": "Empieza por el muelle y usa las calles del pueblo para enlazar con Mi Remanso cuando la orilla no tenga paso. Haz la foto desde un acceso público con vista despejada al litoral.",
+        "management": "Alcaldía de Arboletes / Gobernación de Antioquia (recuperación litoral)",
+        "photoCaption": "Muelle turístico Flor del Paraíso, punto de inicio del paseo costero de Arboletes."
       },
       "en": {
         "name": "Arboletes urban waterfront walk",
@@ -2693,7 +2764,9 @@
           "Town streets towards Mi Remanso",
           "Return to the town centre"
         ],
-        "visitTip": "Start at the pier and use town streets to reach Mi Remanso wherever the shore has no through passage. Take your photograph from a public access point with a clear coastal view."
+        "visitTip": "Start at the pier and use town streets to reach Mi Remanso wherever the shore has no through passage. Take your photograph from a public access point with a clear coastal view.",
+        "management": "Arboletes municipal government and Antioquia department government (coastal recovery)",
+        "photoCaption": "Flor del Paraíso pier, the starting point for the Arboletes waterfront walk."
       },
       "zh": {
         "name": "阿沃莱特斯城区海岸步行",
@@ -2714,7 +2787,9 @@
           "通往米雷曼索的城区街道",
           "返回市中心"
         ],
-        "visitTip": "从码头出发，岸边走不通时经城区街道去米雷曼索。选视野开阔的公共入口拍摄海岸。"
+        "visitTip": "从码头出发，岸边走不通时经城区街道去米雷曼索。选视野开阔的公共入口拍摄海岸。",
+        "management": "阿沃莱特斯市政府与安蒂奥基亚省政府（海岸修复）",
+        "photoCaption": "弗洛尔德尔帕拉伊索旅游码头，阿沃莱特斯海岸步行路线的起点。"
       }
     },
     "checkedOn": "2026-12-11"

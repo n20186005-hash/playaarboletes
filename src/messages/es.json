@@ -1,4 +1,10 @@
 {
+  "accessibility": {
+    "toggleTheme": "Cambiar tema",
+    "closePhoto": "Cerrar foto ampliada",
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Foto siguiente"
+  },
   "meta": {
     "title": "Playa Arboletes, Antioquia: fotos, cómo llegar y qué hacer",
     "description": "Conoce Playa Arboletes en Antioquia: dónde queda, cómo llegar desde Montería y Medellín, fotos, qué hacer, servicios y consejos para tu visita."

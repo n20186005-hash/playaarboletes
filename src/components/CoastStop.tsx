@@ -97,7 +97,7 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
       </Link>
     )]] as const : []),
   ];
-  const facts = [[name,p.copy.es.name],[location,p.map],[kind,c.kind],[guide.managedBy,p.operator],[time,p.duration+' '+minutes],[conditions,c.access]];
+  const facts = [[name,p.copy.es.name],[location,p.map],[kind,c.kind],[guide.managedBy,c.management],[time,p.duration+' '+minutes],[conditions,c.access]];
   return <div className="mb-10 space-y-8" style={{color:'var(--text-primary)'}}>
     <div className="space-y-2"><p className="font-medium">{c.kind} · {p.town}</p>
       <p>{c.look}</p>
@@ -108,7 +108,7 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     <section id="management" className="space-y-3 rounded-xl p-5 sm:p-6" style={{background:'var(--bg-tertiary)',border:'1px solid var(--border-color)'}}>
       <h2 className="font-display text-xl sm:text-2xl font-semibold">{about} {c.name}</h2>
       <dl className="space-y-2">
-        <div><dt className="font-semibold">{guide.managedBy}</dt><dd lang="es">{p.operator}</dd></div>
+        <div><dt className="font-semibold">{guide.managedBy}</dt><dd>{c.management}</dd></div>
       </dl>
       <p>{c.access}</p>
       <p className="text-sm"><a className="underline" href={p.source}>{source}</a> · {p.checkedOn ?? '2026-11-24'}</p>
@@ -126,10 +126,10 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     <Section id="viewpoints" title={photo}><p>{c.photo}</p></Section>
     <Section id="lodging" title={stay}><p>{lodging[stayTown][locale]}</p></Section>
     {p.imageSource && <Section id="photograph" title={gallery}><figure>
-      <img src={'/region/'+slug+'.webp'} alt={c.name+' · '+p.town} loading="lazy" className="w-full h-auto rounded-xl" />
-      <figcaption className="text-sm mt-2">{c.name} · {p.town} · <a className="underline" href={p.imageSource}>{imageSource} · {p.credit}</a></figcaption>
+      <img src={'/region/'+slug+'.webp'} alt={c.photoCaption ?? c.name+' · '+p.town} loading="lazy" className="w-full h-auto rounded-xl" />
+      <figcaption className="text-sm mt-2">{c.photoCaption ?? c.name + ' · ' + p.town} · <a className="underline" href={p.imageSource}>{imageSource} · {p.credit}</a></figcaption>
     </figure></Section>}
-    <Section id="reviews" title={reviews}><a className="underline" href={mapHref}>{reviewLink} · {slug === 'playa-juan' ? p.map.split(',')[0] : p.copy.es.name}</a></Section>
+    <Section id="reviews" title={reviews}><a className="underline" href={mapHref}>{reviewLink} · {slug === 'playa-juan' ? mapDestination : c.name}</a></Section>
     <Section id="navigation" title={directions}><p>{p.map}</p><a className="font-semibold underline" href={mapHref}>{guide.map} · {mapDestination}</a></Section>
     {!topic && <Section id="faqs" title={faq}>{faqEntries.map(([q,a]) =>
       <details key={q} className="rounded-lg p-4 mb-2" style={{background:'var(--bg-tertiary)'}}><summary className="font-medium cursor-pointer">{q}</summary><p className="mt-2">{a}</p></details>)}</Section>}
