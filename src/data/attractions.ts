@@ -169,7 +169,7 @@ export const attractions: Attraction[] = [
       },
     },
   },
-  ...stops.filter((place) => !['monteria','turbo','golfo-de-uraba','castillo-de-arboletes','volcan-de-lodo'].includes(place.slug)).map((place) => {
+  ...stops.filter((place) => !['monteria','turbo','golfo-de-uraba','castillo-de-arboletes','volcan-de-lodo','playa-juan'].includes(place.slug)).map((place) => {
     const localize = (locale: Locale): AttractionContent => ({
       name: place.copy[locale].name, region: place.town,
       desc: place.copy[locale].look, intro: place.copy[locale].body
