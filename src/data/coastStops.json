@@ -25,7 +25,8 @@
         "photo": "Desde la boca del callejón, encuadra el follaje sobre las fachadas; junto al muro, acércate a un detalle de oficio.",
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
-        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento."
+        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
+        "visitTip": "Compara una escena de pesca con otra de la vida del pueblo. Desde la boca del callejón puedes encuadrar palmas y murales sin ocupar las terrazas."
       },
       "en": {
         "name": "Palm Alley, Necoclí",
@@ -45,7 +46,8 @@
         "photo": "Frame the palms above the shopfronts from the lane entrance. Beside the wall, isolate one painted trade.",
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
-        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases."
+        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
+        "visitTip": "Compare a fishing scene with one of town life. From the lane entrance, frame palms and murals without standing in café seating."
       },
       "zh": {
         "name": "内科克利棕榈小巷",
@@ -65,7 +67,8 @@
         "photo": "在巷口让树冠落在立面上方；走近墙边，单拍一处描绘手艺的细节。",
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
-        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。"
+        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
+        "visitTip": "比较描绘捕鱼和城镇日常的墙画。从巷口把棕榈和墙画一同收入画面，给沿街店铺的露台留出通道。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -97,7 +100,8 @@
         "photo": "Desde fuera de la copa encuadra todo el caracolí. Al lado del tronco, usa el hueco para enmarcar la luz.",
         "kind": "Acceso por propiedad rural",
         "hours": "Acuerda una hora con la propiedad antes de salir. La luz de día no implica que el portón esté abierto.",
-        "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar."
+        "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar.",
+        "visitTip": "Rodea el caracolí por el terreno permitido y fíjate en la abertura del tronco a contraluz. Haz la foto desde fuera para dejar espacio al siguiente visitante."
       },
       "en": {
         "name": "Tree of Love and Life at El Hoyito",
@@ -117,7 +121,8 @@
         "photo": "From outside the canopy frame the whole caracolí. Beside the trunk, frame the daylight through the hollow.",
         "kind": "Rural property visit",
         "hours": "Agree a time with the landholder before setting out. Daylight does not guarantee an open gate.",
-        "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering."
+        "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering.",
+        "visitTip": "Walk around the caracolí on permitted ground and spot the backlit opening in its trunk. Photograph it from outside to give the next visitor room."
       },
       "zh": {
         "name": "埃尔奥伊托爱情与生命之树",
@@ -137,7 +142,8 @@
         "photo": "从树冠外拍全树；到树旁从外侧拍进空洞，让透光处成为画面中心。",
         "kind": "乡村私人土地参观",
         "hours": "出发前与土地管理方约好时间，不能仅凭天色判断大门是否开放。",
-        "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。"
+        "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。",
+        "visitTip": "沿允许进入的地面绕树观察，逆光看树干的开口。站在树外拍摄，给后面的游客留出空间。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -169,7 +175,8 @@
         "photo": "Desde la biblioteca busca la relación con el mar; en la entrada fotografía el edificio sin interrumpir clases.",
         "kind": "Centro cultural",
         "hours": "Confirma en recepción la apertura de la sala de visita y, por separado, la disponibilidad de actividades.",
-        "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva."
+        "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva.",
+        "visitTip": "Empieza en la biblioteca y pregunta al personal qué salas se pueden ver. Desde el lado público, compara la vista al mar de la sala de lectura con los espacios de ensayo."
       },
       "en": {
         "name": "Eloísa Garcés Ladeus Cultural House",
@@ -189,7 +196,8 @@
         "photo": "Frame the sea from the library, then the building from its entrance without interrupting classes.",
         "kind": "Cultural centre",
         "hours": "Ask reception when the visitor room opens and whether activities are running that day.",
-        "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation."
+        "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation.",
+        "visitTip": "Start at the library and ask staff which rooms you can visit. From the public areas, compare the reading room’s sea view with the rehearsal spaces."
       },
       "zh": {
         "name": "埃洛伊萨·加尔塞斯文化之家",
@@ -209,7 +217,8 @@
         "photo": "在阅览区将海面纳入画面；退到入口拍建筑外观，避开正在上课的人。",
         "kind": "文化场馆",
         "hours": "向接待处查当日展室开放时间；活动是否举行另行询问。",
-        "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。"
+        "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。",
+        "visitTip": "从图书馆开始，向工作人员询问哪些房间可参观。在公共区域比较阅览室的海景和排练场地的布局。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -241,7 +250,8 @@
         "photo": "Desde la entrada muestra el camino y el horizonte. En el pasillo enfoca la señal de sección evitando lápidas personales.",
         "kind": "Cementerio municipal",
         "hours": "Consulta el horario en la entrada. Un funeral puede modificar el recorrido por las secciones.",
-        "fees": "No hay una tarifa de visita confirmada en la fuente municipal. Pregunta en la portería antes de entrar."
+        "fees": "No hay una tarifa de visita confirmada en la fuente municipal. Pregunta en la portería antes de entrar.",
+        "visitTip": "Lee los nombres de los bloques desde el camino principal. Si hay un funeral, da prioridad a las familias y deja las fotografías para otra parada."
       },
       "en": {
         "name": "Necoclí's Seafront Cemetery",
@@ -261,7 +271,8 @@
         "photo": "From the entrance frame the path against the horizon. In the aisle photograph a section sign without identifiable graves.",
         "kind": "Municipal cemetery",
         "hours": "Check gate hours at the entrance. A funeral may affect access to individual sections.",
-        "fees": "The municipal source gives no confirmed visitor tariff. Ask at the gate before entering."
+        "fees": "The municipal source gives no confirmed visitor tariff. Ask at the gate before entering.",
+        "visitTip": "Read the burial-block names from the main path. If a funeral is taking place, give families room and take photographs at another stop."
       },
       "zh": {
         "name": "内科克利海滨市立墓园",
@@ -281,7 +292,8 @@
         "photo": "从入口拍通道与地平线；在走道边拍分区铭牌，避开私人墓碑。",
         "kind": "市立墓园",
         "hours": "在门口查开闭时间，有葬礼时部分分区会临时调整通行。",
-        "fees": "市政资料未列出核实的参观收费，请在园门确认。"
+        "fees": "市政资料未列出核实的参观收费，请在园门确认。",
+        "visitTip": "从主路辨认墓区的名称。遇到葬礼时把通道留给家属，可把拍摄安排到下一站。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -313,7 +325,9 @@
         "photo": "Desde la entrada encuadra el techo de palma. En la sala consulta antes de fotografiar una vasija junto a su ficha.",
         "kind": "Centro cultural",
         "hours": "Confirma en recepción la apertura de la sala de visita y, por separado, la disponibilidad de actividades.",
-        "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva."
+        "fees": "Consulta en recepción si la visita a la sala o una actividad acompañada requiere pago o reserva.",
+        "visitTip": "Observa cómo los postes y la cubierta de palma definen la maloca. Dentro, compara una urna ceremonial con una herramienta de trabajo y pregunta por sus usos.",
+        "historyDetail": "El inventario municipal cuenta 170 piezas en la colección y registra elementos de uso ceremonial y cotidiano. La maloca reúne la arquitectura tradicional de palma con la presentación de ese patrimonio."
       },
       "en": {
         "name": "El Carlos Archaeology and Ecotourism Centre",
@@ -333,7 +347,9 @@
         "photo": "Frame the palm roof from the entrance. Ask before photographing a vessel with its label inside.",
         "kind": "Cultural centre",
         "hours": "Ask reception when the visitor room opens and whether activities are running that day.",
-        "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation."
+        "fees": "Ask reception whether the room visit or a hosted activity needs payment or a reservation.",
+        "visitTip": "Notice how wooden posts and the palm roof shape the maloca. Inside, compare a ceremonial urn with a tool and ask what each was used for.",
+        "historyDetail": "The municipal inventory lists 170 objects, including pieces for ceremonies and daily use. The palm-roofed maloca brings traditional architecture and the archaeological collection together."
       },
       "zh": {
         "name": "埃尔卡洛斯考古与生态中心",
@@ -353,7 +369,9 @@
         "photo": "从入口拍棕榈叶屋顶；入内先询问能否把陶器及说明牌一起拍下。",
         "kind": "文化场馆",
         "hours": "向接待处查当日展室开放时间；活动是否举行另行询问。",
-        "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。"
+        "fees": "阅览或参观展室、参与讲解活动是否收费或需预约，请分别询问接待处。",
+        "visitTip": "先观察木柱和棕榈屋顶如何构成传统长屋。入内后比较仪式用陶瓮和劳动工具，并询问各自的用途。",
+        "historyDetail": "市政府旅游名录记载馆藏共 170 件，涵盖礼仪与日常用品。棕榈屋顶的传统长屋把建筑本身与考古展品放在同一个参观空间。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -385,7 +403,8 @@
         "photo": "Desde el mirador coloca Bobal en primer plano y el golfo detrás; gira hacia el interior para mostrar el mosaico de potreros.",
         "kind": "Sendero de colina",
         "hours": "Fija con el guía hora de salida y regreso antes del anochecer; confirma si el sendero se puede usar tras la lluvia.",
-        "fees": "Aclara si el precio del guía cubre transporte y permisos para cruzar predios."
+        "fees": "Aclara si el precio del guía cubre transporte y permisos para cruzar predios.",
+        "visitTip": "Desde el mirador, localiza la playa Bobal, la boca de la ensenada y el relieve interior en ese orden. Una foto panorámica permite conservar las tres referencias."
       },
       "en": {
         "name": "Eagle Hill above Bobal",
@@ -405,7 +424,8 @@
         "photo": "Frame Bobal against the gulf from the viewpoint, then turn inland towards the patchwork of pasture.",
         "kind": "Hill trail",
         "hours": "Set a start and return time with the guide before dark. Check whether rain has affected the approach.",
-        "fees": "Check whether a guiding quote covers transport and permission to cross private land."
+        "fees": "Check whether a guiding quote covers transport and permission to cross private land.",
+        "visitTip": "From the lookout, pick out Bobal Beach, the inlet mouth and the inland hills in that order. A panorama can capture all three."
       },
       "zh": {
         "name": "博瓦尔海岸鹰山",
@@ -425,7 +445,8 @@
         "photo": "从观景处让博瓦尔海岸在前、海湾在后；转向内陆另拍拼接般的牧场。",
         "kind": "山地小径",
         "hours": "与向导约好出发与天黑前的返程时间，下雨后先查小径能否通行。",
-        "fees": "询问向导报价是否包含接驳及穿过私人土地的许可。"
+        "fees": "询问向导报价是否包含接驳及穿过私人土地的许可。",
+        "visitTip": "到观景处后依次找博瓦尔海滩、海湾入口和内陆山地。用全景拍摄可把三处地貌放在同一张照片中。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -457,7 +478,8 @@
         "photo": "Desde suelo firme usa la vegetación de orilla como primer plano. Desde el mismo acceso abre el encuadre sobre el agua.",
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
-        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita."
+        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
+        "visitTip": "Dedica unos minutos a recorrer con prismáticos el límite entre vegetación y agua abierta. Toma una foto amplia desde el acceso para mostrar el tamaño de la ciénaga."
       },
       "en": {
         "name": "La Marimonda Freshwater Lagoon",
@@ -477,7 +499,8 @@
         "photo": "From the firm bank use emergent vegetation in the foreground. At the same access widen the frame over open water.",
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
-        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price."
+        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
+        "visitTip": "Spend a few minutes scanning the boundary between vegetation and open water with binoculars. A wide shot from the access point shows the wetland’s scale."
       },
       "zh": {
         "name": "马里蒙达淡水潟湖",
@@ -497,7 +520,8 @@
         "photo": "站在坚实的岸边，以挺水植物作前景；在同一入口拉宽画幅拍开阔湖面。",
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
-        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。"
+        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
+        "visitTip": "在入口处用望远镜沿着水草和开阔水面的交界慢慢观察。拍一张广角照片，可以看出湿地的尺度。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -529,7 +553,8 @@
         "photo": "Desde el punto indicado encuadra los canales entre las plantas; desde el borde firme espera los reflejos de aves sobre el agua.",
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
-        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita."
+        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
+        "visitTip": "En vez de seguir una sola ave, observa un punto fijo en el margen inundable. La espera permite ver qué animales usan el agua somera y cuáles permanecen entre la vegetación."
       },
       "en": {
         "name": "El Salado Wetland",
@@ -549,7 +574,8 @@
         "photo": "From the designated stop frame channels between plants. From the firm bank wait for bird reflections on the water.",
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
-        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price."
+        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
+        "visitTip": "Watch one stretch of the floodable edge for a while. You can see which animals use the shallows and which stay in the vegetation."
       },
       "zh": {
         "name": "埃尔萨拉多湿地",
@@ -569,7 +595,8 @@
         "photo": "在指定停靠点拍植物间的水道；在坚实岸边等水鸟与倒影同框。",
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
-        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。"
+        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
+        "visitTip": "在易被水淹的岸边选一段固定视野，静候片刻，观察哪些动物在浅水活动、哪些留在植被间。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -601,7 +628,8 @@
         "photo": "Desde la lancha encuadra las raíces al nivel del agua. Al salir del manglar abre el plano hacia la ensenada.",
         "kind": "Ensenada y manglar",
         "hours": "Confirma con el patrón salida y regreso antes de acercarte al embarcadero; el itinerario depende de la navegación.",
-        "fees": "Pide precio de ida y vuelta y confirma si hay guía y desembarque incluidos."
+        "fees": "Pide precio de ida y vuelta y confirma si hay guía y desembarque incluidos.",
+        "visitTip": "Pide al operador que señale el paso de agua abierta a manglar. Fotografía las raíces desde la embarcación y deja espacio en el encuadre para mostrar dónde se encuentran río y mar."
       },
       "en": {
         "name": "Rionegro Mangrove Inlet",
@@ -621,7 +649,8 @@
         "photo": "From the boat frame roots at water level. As the boat leaves the mangrove widen the frame towards the inlet.",
         "kind": "Inlet and mangroves",
         "hours": "Confirm sailing and return times with the skipper before going to the landing. The route depends on navigation conditions.",
-        "fees": "Ask for a return quote and check whether guiding and a landing are included."
+        "fees": "Ask for a return quote and check whether guiding and a landing are included.",
+        "visitTip": "Ask the boat operator to point out the transition from open water to mangrove. Photograph roots from the boat and leave room in the frame for the meeting of river and sea."
       },
       "zh": {
         "name": "里奥内格罗红树林海湾",
@@ -641,7 +670,8 @@
         "photo": "从船上向水线拍根系；驶出红树林时转拍开阔的海湾。",
         "kind": "海湾与红树林",
         "hours": "先向船方确认出航与回程时间再去码头，实际航线取决于当日航行条件。",
-        "fees": "询往返船价，并确认是否含讲解与登陆。"
+        "fees": "询往返船价，并确认是否含讲解与登陆。",
+        "visitTip": "请船家指出开阔水面进入红树林的位置。从船上拍根系，构图时保留河流与海水相接的水面。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -673,7 +703,8 @@
         "photo": "Ante la entrada encuadra la fachada completa. Si se permite en el interior, recoge el contraste entre oro y blanco desde el umbral.",
         "kind": "Iglesia católica",
         "hours": "Pregunta por las misas y el acceso para visitas. La plaza exterior puede recorrerse aun cuando el templo esté cerrado.",
-        "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior."
+        "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior.",
+        "visitTip": "Antes de entrar, toma la fachada desde el parque. Dentro, sigue el eje de la nave hasta distinguir las molduras doradas y las imágenes, dejando libre el paso hacia el altar."
       },
       "en": {
         "name": "Our Lady of Carmen Church",
@@ -693,7 +724,8 @@
         "photo": "Frame the façade from the entrance. Where indoor pictures are permitted, capture the gold and white contrast from the threshold.",
         "kind": "Catholic church",
         "hours": "Ask about Mass and visitor access. The outside square can be visited while the church is closed.",
-        "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside."
+        "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside.",
+        "visitTip": "Photograph the façade from the park before entering. Inside, follow the nave’s sightline to pick out gilt mouldings and devotional images, keeping the way to the altar clear."
       },
       "zh": {
         "name": "卡门圣母教堂",
@@ -713,7 +745,8 @@
         "photo": "在入口前拍正立面；室内获准拍摄时，从门槛边取景，突出金色装饰与白墙。",
         "kind": "天主教堂",
         "hours": "先问弥撒与参观时间；即使教堂关门，仍可留在外部广场欣赏立面。",
-        "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。"
+        "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。",
+        "visitTip": "入内前可从公园拍正立面。走进中殿后沿中轴看金色线脚和圣像，保持通往祭坛的走道畅通。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -745,7 +778,9 @@
         "photo": "Desde un banco mira hacia el mar; desde una calle transversal encuadra el encuentro entre la ciudad y el paseo.",
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
-        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento."
+        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
+        "visitTip": "Empieza donde una calle del pueblo desemboca en el malecón. Recorre el paseo hasta un acceso a la playa y vuelve por el lado urbano para apreciar su conexión con los comercios.",
+        "historyDetail": "Los pasos transversales conectan las calles con el agua, mientras el paseo longitudinal cose el borde urbano. Esta diferencia se aprecia al caminar primero desde el pueblo y después en paralelo a la playa."
       },
       "en": {
         "name": "Las Américas Seafront Promenade",
@@ -765,7 +800,9 @@
         "photo": "Face the sea from a bench. From a cross street frame the point where town meets promenade.",
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
-        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases."
+        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
+        "visitTip": "Start where a town street meets the promenade. Walk to a beach entrance and return along the town side to see how the shops connect to the waterfront.",
+        "historyDetail": "Cross paths connect the streets to the water, while the promenade runs along the town edge. Walk first from the town and then parallel to the beach to see both functions."
       },
       "zh": {
         "name": "美洲滨海步道",
@@ -785,7 +822,9 @@
         "photo": "在座椅旁朝海拍；换到横街，拍城镇街道接入滨海步道的位置。",
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
-        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。"
+        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
+        "visitTip": "从一条城区街道与滨海步道相接的路口出发，沿海走到沙滩入口，再从靠城一侧折回，观察商铺与滨海空间如何相连。",
+        "historyDetail": "横向通道把城区街道接到水边，纵向步道则沿着城区边缘展开。先从街区走向海边，再沿海滩平行步行，就能体会两种通道的不同用途。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -817,7 +856,8 @@
         "photo": "Desde el paseo fotografía la plataforma sobre pilotes. Desde el lado terrestre muestra su unión con el muelle sin bloquear embarques.",
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
-        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista."
+        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
+        "visitTip": "Confirma el punto de embarque en tu billete antes de entrar en una fila. Desde tierra puedes ver los pilotes y la plataforma sin acercarte a equipajes ni rampas."
       },
       "en": {
         "name": "Necoclí Passenger Pier",
@@ -837,7 +877,8 @@
         "photo": "From the promenade frame the piled platform. From land frame its connection to the pier while keeping the boarding lane clear.",
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
-        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier."
+        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
+        "visitTip": "Check the boarding point on your ticket before joining a queue. From land, you can see the piles and platform while staying clear of luggage and ramps."
       },
       "zh": {
         "name": "内科克利客运码头",
@@ -857,7 +898,8 @@
         "photo": "从步道拍架在桩柱上的平台；再从陆地一侧拍栈桥衔接处，让出登船通道。",
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
-        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。"
+        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
+        "visitTip": "排队前先按船票核对登船点。在陆地一侧就能看到支撑桩和平台，给行李搬运和登船坡道留出空间。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -889,7 +931,8 @@
         "photo": "Desde la acera frente a Gerardo Ocampo encuadra los retratos; desde la calle de la playa busca animales pintados.",
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
-        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento."
+        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
+        "visitTip": "Compara los rostros pintados junto a la escuela con los animales de los accesos a El Turista. Si haces fotos, encuadra el muro desde la acera y deja libres las puertas."
       },
       "en": {
         "name": "Gerardo Ocampo School Street Murals",
@@ -909,7 +952,8 @@
         "photo": "Frame portraits from the pavement outside Gerardo Ocampo. Look for painted animals from a beach access street.",
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
-        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases."
+        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
+        "visitTip": "Compare the portraits by the school with the wildlife painted near El Turista’s beach approaches. Frame the walls from the pavement and keep the gates clear."
       },
       "zh": {
         "name": "赫拉尔多·奥坎波学校街头壁画",
@@ -929,7 +973,8 @@
         "photo": "在赫拉尔多·奥坎波校外人行道拍肖像；到通海街道再拍动物壁画。",
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
-        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。"
+        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
+        "visitTip": "先看学校附近墙画里的人物肖像，再到游客海滩入口比较动物图案。从人行道拍墙画，给校门留出通道。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -961,7 +1006,8 @@
         "photo": "Desde la parte alta encuadra el espacio de desembarque. Desde el acceso muestra cómo las casas enmarcan la playa de trabajo.",
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Desde el acceso urbano, busca el tramo donde el pueblo queda más cerca de la arena. Observa la playa desde un lateral si coincides con una actividad musical o de pesca."
       },
       "en": {
         "name": "El Pescador Beach",
@@ -981,7 +1027,8 @@
         "photo": "Frame the landing area from the upper beach. From the entrance show how houses enclose the working shore.",
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "From the town access, find the stretch where buildings come closest to the sand. Watch from one side if a music event or fishing activity is underway."
       },
       "zh": {
         "name": "渔人海滩",
@@ -1001,7 +1048,8 @@
         "photo": "从高处沙地拍上岸作业区；从入口拍房屋与作业海滩的相对位置。",
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "从城区入口找房屋最靠近沙滩的一段。遇到音乐活动或渔民作业时，站到一旁观察。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1033,7 +1081,8 @@
         "photo": "Desde el acceso pintado encuadra la salida al mar; desde la arena gira hacia la calle para mostrar los dos ambientes.",
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Baja desde una calle con acceso público y localiza un punto reconocible para el regreso. En el camino hacia la arena, fíjate en cómo los murales anuncian la llegada al golfo."
       },
       "en": {
         "name": "El Turista Beach",
@@ -1053,7 +1102,8 @@
         "photo": "Frame the opening towards the sea from a painted access lane. From the sand turn towards town to show both settings.",
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "Take a public approach from town and pick a landmark for your return. As you reach the sand, look for the murals that mark the approach to the gulf."
       },
       "zh": {
         "name": "内科克利游客海滩",
@@ -1073,7 +1123,8 @@
         "photo": "在彩绘巷道朝海拍出口；走上沙滩后回头，把街面与沙地放进同一张照片。",
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "经城区公共入口走到海边，记住一个回程地标。靠近沙滩时，留意通往海湾的街口墙画。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1105,7 +1156,8 @@
         "photo": "Desde la arena seca encuadra las bandas grises y beige. Desde el acceso muestra la transición entre casas y orilla.",
         "kind": "Playa urbana",
         "hours": "Elige horas de luz para caminar. Sigue los avisos locales de ese sector para conocer las condiciones de uso de la orilla.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Haz una caminata corta por la franja seca. Un encuadre bajo desde arena firme deja ver los tonos grises y beige junto con la línea de pleamar."
       },
       "en": {
         "name": "La Primavera Beach",
@@ -1125,7 +1177,8 @@
         "photo": "From the dry sand frame grey and beige bands. From the entrance show the change from houses to shore.",
         "kind": "Town beach",
         "hours": "Choose daylight for the walk and check notices for the stretch of shore you intend to use.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "Take a short walk along the dry sand. A low angle from firm sand shows the grey and beige tones beside the high-water line."
       },
       "zh": {
         "name": "拉普里马韦拉海滩",
@@ -1145,7 +1198,8 @@
         "photo": "从干沙处拍灰色和米色的条带；退到入口再拍房屋与岸线的过渡。",
         "kind": "城区海滩",
         "hours": "建议在日照时段行走，按计划前往的岸段核对现场公告。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "沿干沙走一小段。从稳固的沙面用低机位拍摄，可以把灰色、米色沙层和高潮线一起拍下来。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1177,7 +1231,8 @@
         "photo": "Desde la playa apunta al norte hacia el manglar. Desde el acceso del pueblo muestra la transición del terreno cultivado a la arena.",
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Pide el descenso en el poblado de El Totumo. En la playa, mira hacia Caimán Nuevo para distinguir la vegetación del estuario y organiza el regreso desde el mismo acceso."
       },
       "en": {
         "name": "El Totumo Village Beach",
@@ -1197,7 +1252,8 @@
         "photo": "From the beach point north towards the mangrove. From the village access frame the transition from cultivated ground to sand.",
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "Ask to be dropped at El Totumo village. On the beach, look toward Caimán Nuevo for the estuary vegetation, then return by the same access."
       },
       "zh": {
         "name": "埃尔托图莫乡村海滩",
@@ -1217,7 +1273,8 @@
         "photo": "从海滩朝北拍红树林；从村口拍耕地到沙地的过渡。",
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "乘车时告知司机在托图莫村下车。到海滩后朝凯曼努埃沃河口看，辨认河口植被，回程走同一个入口。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1249,7 +1306,8 @@
         "photo": "Desde el borde del caserío encuadra el litoral pesquero. Desde la parte alta de la playa muestra las embarcaciones sin acercarte a las redes.",
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Empieza desde el acceso del poblado y pregunta allí por el regreso. Si hay faena en la playa, deja libre el tramo que ocupan redes y aparejos y camina por la arena más despejada."
       },
       "en": {
         "name": "Mulatos Fishing Beach",
@@ -1269,7 +1327,8 @@
         "photo": "Frame the fishing coast from the edge of the settlement, then the boats from the upper beach, clear of the nets.",
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "Start from the village access and ask there about transport back. If fishing is underway, give nets and gear room and walk on the clearer sand."
       },
       "zh": {
         "name": "穆拉托斯渔村海滩",
@@ -1289,7 +1348,8 @@
         "photo": "在聚落边缘拍渔村海岸；站在靠陆沙地拍渔船，不走近网具。",
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "从村里的入口进入，先问清回程交通。遇到渔民作业时，避开铺着渔网和渔具的岸段，沿较空旷的沙地走。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1321,7 +1381,8 @@
         "photo": "Desde arena firme encuadra el perfil del espolón. Retrocede hacia el acceso para incluir la playa gris delante de las olas.",
         "kind": "Playa de vereda",
         "hours": "Confirma el acceso en el pueblo y organiza la vuelta antes de perder la luz; en la playa no hay un horario único de servicios.",
-        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio."
+        "fees": "El acceso a la playa pública no incluye alquiler de equipo, comidas ni traslados. Confirma cada precio con quien presta el servicio.",
+        "visitTip": "Usa la formación natural como referencia para orientarte. Desde la arena firme, toma una vista que incluya la línea de costa a ambos lados del espolón."
       },
       "en": {
         "name": "San Sebastián Beach",
@@ -1341,7 +1402,8 @@
         "photo": "From firm sand frame the spur in profile. Step back towards the access to include grey sand in front of the breakers.",
         "kind": "Village beach",
         "hours": "Check the access in the village and arrange a return before dark. Beach services have no common schedule.",
-        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider."
+        "fees": "Public beach access does not include gear rental, food or transfers. Confirm each price with the provider.",
+        "visitTip": "Use the natural projection as a landmark. From firm sand, frame the shoreline on both sides of it."
       },
       "zh": {
         "name": "圣塞巴斯蒂安海滩",
@@ -1361,7 +1423,8 @@
         "photo": "在坚实沙地拍突堤轮廓；退向入口，让灰沙成为浪线前的前景。",
         "kind": "村落海滩",
         "hours": "先在村里问进路，约好天黑前返程；海滩各项服务并无统一时间。",
-        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。"
+        "fees": "公共沙滩通行不包括装备租赁、餐饮或接驳，各项收费向服务方查询。",
+        "visitTip": "把天然岬状地形当作方位参照。站在稳固沙地上，拍下它两侧的海岸线。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1393,7 +1456,8 @@
         "photo": "Desde la ribera firme encuadra la sombra del manglar; desde el mismo tramo dirige la cámara a la abertura luminosa del golfo.",
         "kind": "Observación de ribera",
         "hours": "Consulta el estado de las orillas antes de salir; una crecida puede cambiar el acceso incluso de día.",
-        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita."
+        "fees": "Acuerda guía y traslado por separado. La referencia municipal no publica una tarifa única de visita.",
+        "visitTip": "Observa primero la sombra bajo las raíces y después el agua clara hacia el golfo. Para fotografiar aves desde tierra, escoge un punto fijo y espera con el zoom preparado."
       },
       "en": {
         "name": "Necoclí River Mouth",
@@ -1413,7 +1477,8 @@
         "photo": "From the firm bank frame mangrove shade, then from the same stretch turn towards the bright opening to the gulf.",
         "kind": "Wetland bank observation",
         "hours": "Check the banks before departure. Rising water can change access during daylight.",
-        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price."
+        "fees": "Agree guiding and transport separately. The municipal listing gives no single admission price.",
+        "visitTip": "Look first into the shade below the roots, then out toward the brighter gulf. For bird photographs from land, pick one vantage point and wait with your zoom ready."
       },
       "zh": {
         "name": "内科克利河口",
@@ -1433,7 +1498,8 @@
         "photo": "在坚实河岸向红树林树荫取景；换个方向拍河口外明亮的海湾。",
         "kind": "湿地岸边观察",
         "hours": "出发前确认岸线状况；即使在白天，涨水也可能改变可以到达的位置。",
-        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。"
+        "fees": "向导及接驳分别议价；市政资料没有列出统一游览票价。",
+        "visitTip": "先看根系下的阴影，再看朝向海湾的明亮水面。想在陆地上拍鸟，可选定一个机位，用变焦等待鸟出现。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1465,7 +1531,8 @@
         "photo": "Desde el punto firme encuadra la loma baja contra las colinas. Usa el zoom para los detalles del barro.",
         "kind": "Volcán de lodo",
         "hours": "Confirma con el responsable del acceso si la zona de observación está habilitada ese día, antes de viajar.",
-        "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible."
+        "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible.",
+        "visitTip": "Separa esta parada de la visita a la colección arqueológica. Al llegar al cráter, usa un punto firme para observar el borde bajo y su relación con las lomas vecinas."
       },
       "en": {
         "name": "El Carlos Mud Volcano",
@@ -1485,7 +1552,8 @@
         "photo": "From the firm viewpoint frame the low mound against the hills. Use the zoom for details of the mud.",
         "kind": "Mud volcano",
         "hours": "Before travelling, ask the access contact whether the viewing area is open that day.",
-        "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered."
+        "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered.",
+        "visitTip": "Plan this separately from the archaeological collection. At the crater, find firm ground to look at its low rim against the surrounding hills."
       },
       "zh": {
         "name": "埃尔卡洛斯泥火山",
@@ -1505,7 +1573,8 @@
         "photo": "在坚实观察点拍低矮泥丘和远山；用变焦拍泥面细节。",
         "kind": "泥火山",
         "hours": "动身前询问入口管理方，当天是否开放观察区域。",
-        "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。"
+        "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。",
+        "visitTip": "把泥火山和考古展馆分成两站。走到火山口附近后，在结实地面上观察低矮的火山口边缘与周边山丘。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1537,7 +1606,8 @@
         "photo": "En el camino autorizado fotografía el paisaje ganadero. Desde la parada del guía encuadra el cráter sin acercarte al borde.",
         "kind": "Acceso por propiedad rural",
         "hours": "Acuerda una hora con la propiedad antes de salir. La luz de día no implica que el portón esté abierto.",
-        "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar."
+        "fees": "Pregunta si el permiso de paso y el acompañamiento tienen cargos distintos; confirma el total antes de entrar.",
+        "visitTip": "Pregunta en la hacienda por el recorrido autorizado y el punto de regreso. Al llegar, encuadra la pequeña boca de lodo con parte del paisaje rural alrededor."
       },
       "en": {
         "name": "Virgen del Cobre Mud Volcano",
@@ -1557,7 +1627,8 @@
         "photo": "From the authorised approach photograph the pastoral landscape. At the guide’s stop frame the crater without approaching its rim.",
         "kind": "Rural property visit",
         "hours": "Agree a time with the landholder before setting out. Daylight does not guarantee an open gate.",
-        "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering."
+        "fees": "Ask whether access and accompaniment have separate charges and agree the total before entering.",
+        "visitTip": "Ask the hacienda which walking route is open and where to turn back. At the crater, frame the small mud vent against its rural surroundings."
       },
       "zh": {
         "name": "科布雷圣母泥火山",
@@ -1577,7 +1648,8 @@
         "photo": "从获准小径拍牧场；抵达向导指定的停靠点后拍泥口，不靠近边缘。",
         "kind": "乡村私人土地参观",
         "hours": "出发前与土地管理方约好时间，不能仅凭天色判断大门是否开放。",
-        "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。"
+        "fees": "先问土地通行和陪同是否分别收费，进场前确认总价。",
+        "visitTip": "先向庄园询问开放的步行线路及折返点。到达后把小型泥口和周围乡间景观一起拍进去。"
       }
     },
     "credit": "Alcaldía de Necoclí",
@@ -1609,7 +1681,8 @@
         "photo": "Desde Avenida Primera enmarca el río con las ramas; en la plaza encuadra las figuras del porro con espacio alrededor.",
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
-        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento."
+        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
+        "visitTip": "Empieza por el tramo de la Avenida Primera y busca el Damasco. Desde allí, alterna una mirada al río con otra a la arboleda para entender el antiguo corredor fluvial y el paseo actual."
       },
       "en": {
         "name": "Sinú Riverside Promenade",
@@ -1629,7 +1702,8 @@
         "photo": "From Avenida Primera frame the river with branches. In the square leave space around the porro figures.",
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
-        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases."
+        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
+        "visitTip": "Start on Avenida Primera and find the Damasco monument. Look out at the river, then back at the trees to connect the old transport corridor with today’s promenade."
       },
       "zh": {
         "name": "锡努河滨步道",
@@ -1649,7 +1723,8 @@
         "photo": "在第一大道用树枝框住河面；到广场为波罗音乐人物造型留出周围环境。",
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
-        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。"
+        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
+        "visitTip": "从第一大道的河滨段出发，找到达马斯科纪念物。先看锡努河，再回望树荫步道，比较昔日的河运通道与今天的公共空间。"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1681,7 +1756,8 @@
         "photo": "Desde el área de espera fotografía la cubierta al acercarse a la rampa; desde el paseo abre el plano a la orilla opuesta.",
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
-        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista."
+        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
+        "visitTip": "Antes de abordar, observa una maniobra completa desde el punto de espera. Fíjate en cómo se alinean plataforma y rampa para el descenso de los pasajeros."
       },
       "en": {
         "name": "Sinú River Ferry Landings",
@@ -1701,7 +1777,8 @@
         "photo": "From the waiting area frame the deck approaching the ramp. From the promenade widen the view to the opposite bank.",
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
-        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier."
+        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
+        "visitTip": "Before boarding, watch a full docking manoeuvre from the waiting area. Notice how the platform lines up with the landing for passengers to step off."
       },
       "zh": {
         "name": "锡努河平板渡船码头",
@@ -1721,7 +1798,8 @@
         "photo": "在候船区拍渡船甲板与坡道逐渐对齐；从河滨步道拍向对岸。",
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
-        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。"
+        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
+        "visitTip": "登船前先在等候区观察一次完整靠岸过程，看平台如何对准坡道，让乘客下船。"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1753,7 +1831,8 @@
         "photo": "Desde la acera encuadra dos fachadas con programación distinta. Desde la entrada elegida fotografía el cartel sin invadir el local.",
         "kind": "Zona de restauración y música",
         "hours": "Comprueba el programa del local elegido y la hora de cierre; los negocios no comparten cartelera.",
-        "fees": "Consulta carta, consumo mínimo y entrada antes de pedir mesa en el local."
+        "fees": "Consulta carta, consumo mínimo y entrada antes de pedir mesa en el local.",
+        "visitTip": "Recorre todo el pasaje antes de elegir mesa. Desde la acera, distingue los locales orientados a cenar de los que centran la visita en música o baile."
       },
       "en": {
         "name": "Pasaje del Sol Dining Quarter",
@@ -1773,7 +1852,8 @@
         "photo": "From the pavement frame two venues with different programmes. From your chosen doorway frame its programme board.",
         "kind": "Dining and music district",
         "hours": "Check the chosen venue’s programme and closing time. Each business has its own schedule.",
-        "fees": "Check menu prices, any minimum spend and admission before taking a table."
+        "fees": "Check menu prices, any minimum spend and admission before taking a table.",
+        "visitTip": "Walk the full stretch before choosing a table. From the pavement, distinguish venues set up for dinner from those focused on music or dancing."
       },
       "zh": {
         "name": "太阳巷餐饮街区",
@@ -1793,7 +1873,8 @@
         "photo": "在人行道上拍两家节目风格不同的店面；到选中的店门口拍节目牌。",
         "kind": "餐饮音乐街区",
         "hours": "按选定店家查询节目和打烊时间，各场地独立安排。",
-        "fees": "入座前查菜单、最低消费与可能的入场费。"
+        "fees": "入座前查菜单、最低消费与可能的入场费。",
+        "visitTip": "先走完这段街区再选店。从人行道观察哪些店适合坐下吃饭，哪些以音乐或跳舞为主。"
       }
     },
     "credit": "Alcaldía de Montería",
@@ -1825,7 +1906,8 @@
         "photo": "Desde la plaza encuadra las torres. Desde la calle que lleva al mercado mira atrás para incluir la escala de las casas comerciales.",
         "kind": "Iglesia católica",
         "hours": "Pregunta por las misas y el acceso para visitas. La plaza exterior puede recorrerse aun cuando el templo esté cerrado.",
-        "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior."
+        "fees": "Para ver la fachada desde el espacio público no hace falta entrada. Pregunta a la parroquia por cualquier actividad en el interior.",
+        "visitTip": "Cruza la plaza para ver juntas las torres y las fachadas comerciales. Después, acércate al templo y continúa hacia el mercado para seguir el vínculo entre plaza y río."
       },
       "en": {
         "name": "Santa Cruz Cathedral, Lorica",
@@ -1845,7 +1927,8 @@
         "photo": "From the square frame the towers. From the street towards the market look back to include the scale of trading houses.",
         "kind": "Catholic church",
         "hours": "Ask about Mass and visitor access. The outside square can be visited while the church is closed.",
-        "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside."
+        "fees": "Viewing the façade from public space needs no ticket. Ask parish staff about activities inside.",
+        "visitTip": "Cross the square to see the towers and commercial façades together. Then approach the church and continue toward the market to follow the link between square and river."
       },
       "zh": {
         "name": "洛里卡圣十字主教座堂",
@@ -1865,7 +1948,8 @@
         "photo": "从广场拍双塔；走向市场的街上回望，将商宅与座堂的尺度放在一起。",
         "kind": "天主教堂",
         "hours": "先问弥撒与参观时间；即使教堂关门，仍可留在外部广场欣赏立面。",
-        "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。"
+        "fees": "从公共空间看立面无需门票；堂内活动请询问堂区工作人员。",
+        "visitTip": "穿过广场，取一个能同时看见教堂双塔和商铺立面的位置。走近教堂后再去市场，沿途留意广场与河岸怎样相接。"
       }
     },
     "credit": "Colombia Travel",
@@ -1898,7 +1982,8 @@
         "photo": "Desde el punto habilitado encuadra la loma y el litoral. Un encuadre cerrado muestra el relieve sin acercarte a bordes erosionados.",
         "kind": "Volcán de lodo",
         "hours": "Confirma con el responsable del acceso si la zona de observación está habilitada ese día, antes de viajar.",
-        "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible."
+        "fees": "Pregunta en la entrada por el coste del acceso y cualquier servicio de acompañamiento o aseo disponible.",
+        "visitTip": "Busca una vista que incluya el relieve del cráter y la línea de costa. Si el acceso al parque está restringido, usa únicamente el punto de observación habilitado que indiquen los responsables."
       },
       "en": {
         "name": "Arboletes Mud Volcano",
@@ -1918,7 +2003,8 @@
         "photo": "From the authorised viewpoint frame mound and coast. Use a tighter crop for the relief from clear of eroding edges.",
         "kind": "Mud volcano",
         "hours": "Before travelling, ask the access contact whether the viewing area is open that day.",
-        "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered."
+        "fees": "Ask at the entrance about access charges and any guiding or washing facilities offered.",
+        "visitTip": "Look for a view that includes the crater’s relief and the coastline. If the park’s access is restricted, use only the viewing area designated by the site team."
       },
       "zh": {
         "name": "阿沃莱特斯泥火山",
@@ -1938,7 +2024,8 @@
         "photo": "在开放观察处将泥丘与海岸同框；留在稳定位置，用较紧画幅拍地形细节。",
         "kind": "泥火山",
         "hours": "动身前询问入口管理方，当天是否开放观察区域。",
-        "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。"
+        "fees": "到入口分别查询进场、陪同与冲洗设施的收费及供应情况。",
+        "visitTip": "找能同时看见火山口地势与海岸线的角度。园区限制进入时，只从工作人员标示的开放观景区观看。"
       }
     },
     "duration": "30–60"
@@ -1970,7 +2057,8 @@
         "photo": "Desde la recepción encuadra las torres. Desde el área contratada muestra los elementos acuáticos respetando la privacidad de bañistas.",
         "kind": "Complejo de ocio privado",
         "hours": "Consulta en recepción los horarios específicos de piscina, atracciones y hotel para la fecha elegida.",
-        "fees": "Pide una cotización que indique alojamiento, entradas al parque y servicios incluidos para cada persona."
+        "fees": "Pide una cotización que indique alojamiento, entradas al parque y servicios incluidos para cada persona.",
+        "visitTip": "Desde la recepción, ubica primero el recorrido hacia las piscinas y los puntos de encuentro del grupo. Deja la foto de las torres para un espacio común donde puedas encuadrarlas completas."
       },
       "en": {
         "name": "Riviera del Sol Castle Resort",
@@ -1990,7 +2078,8 @@
         "photo": "Frame the towers from reception. From your admitted area capture the water features while respecting bathers’ privacy.",
         "kind": "Private leisure resort",
         "hours": "Ask reception for the pool, rides and hotel hours on your chosen date.",
-        "fees": "Ask for an itemised quote covering lodging, park admission and included services per person."
+        "fees": "Ask for an itemised quote covering lodging, park admission and included services per person.",
+        "visitTip": "From reception, locate the swimming-pool route and agree on meeting points for your group. Photograph the towers from a common area where they fit in the frame."
       },
       "zh": {
         "name": "太阳里维埃拉城堡度假区",
@@ -2010,7 +2099,8 @@
         "photo": "在接待处向上拍塔楼；从获准进入的区域拍水上设施，避免拍到泳客。",
         "kind": "私人度假设施",
         "hours": "向接待处查所选日期的泳池、游乐设施及酒店各自的服务时段。",
-        "fees": "请索取逐项报价，列明每人的住宿、水上乐园门票与所含服务。"
+        "fees": "请索取逐项报价，列明每人的住宿、水上乐园门票与所含服务。",
+        "visitTip": "从接待处先辨认通往泳池的路线，并约好同行者的会合点。在能看见塔楼全貌的公共区域拍照。"
       }
     },
     "duration": "90–180"
@@ -2042,7 +2132,8 @@
         "photo": "Desde la calle encuadra El Waffe y las embarcaciones. Desde el borde público vuelve la cámara hacia los comercios del puerto.",
         "kind": "Frente portuario",
         "hours": "Para observar desde tierra, elige luz de día. Si vas a embarcar, confirma con el transportista la salida y el último regreso.",
-        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista."
+        "fees": "Observar desde el acceso público y viajar son actividades distintas. Confirma tarifa, destino y regreso con el transportista.",
+        "visitTip": "Empieza por el lado de tierra de El Waffe. Separa la visita al mercado de la observación del embarcadero para poder detenerte sin interrumpir el movimiento de personas y carga."
       },
       "en": {
         "name": "Turbo and El Waffe Waterfront",
@@ -2062,7 +2153,8 @@
         "photo": "From the street frame El Waffe and the boats. From the public edge turn the camera towards the port businesses.",
         "kind": "Waterfront and landing",
         "hours": "Use daylight for a land visit. For a crossing confirm departure and last return with the carrier.",
-        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier."
+        "fees": "Viewing from the public approach and taking a boat are separate activities. Check fare, destination and return with the carrier.",
+        "visitTip": "Start on the land side of El Waffe. Visit the market and watch the landing as separate stops so you can pause away from passengers and cargo."
       },
       "zh": {
         "name": "图尔博与埃尔瓦费码头",
@@ -2082,7 +2174,8 @@
         "photo": "从街边拍埃尔瓦费与船只；在公共岸段转身拍码头商铺。",
         "kind": "滨水码头",
         "hours": "从陆上观看建议选白天；要乘船则向承运人核实发船与末班回程时间。",
-        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。"
+        "fees": "从公共岸段观景与乘船分别安排；请向船方核实票价、目的地及返程。",
+        "visitTip": "从埃尔瓦费靠陆地的一侧出发，把逛市场和看码头分成两站，停留时给上下船乘客和货物留出空间。"
       }
     },
     "duration": "30–45"
@@ -2114,7 +2207,8 @@
         "photo": "Desde el paseo de Necoclí fotografía el horizonte abierto. En una salida autorizada al Atrato, encuadra el manglar desde la embarcación.",
         "kind": "Golfo y estuario",
         "hours": "Observa desde la costa con luz de día. Las salidas al delta tienen horas independientes que confirma el operador.",
-        "fees": "Ver el golfo desde el malecón es independiente de contratar una lancha. Solicita precio de ida y vuelta para el delta."
+        "fees": "Ver el golfo desde el malecón es independiente de contratar una lancha. Solicita precio de ida y vuelta para el delta.",
+        "visitTip": "Para una primera visita, observa el golfo desde un tramo público de la ribera oriental. Si tu plan incluye Bocas del Atrato, pregunta por un itinerario que indique expresamente la desembocadura."
       },
       "en": {
         "name": "Gulf of Urabá",
@@ -2134,7 +2228,8 @@
         "photo": "From Necoclí’s promenade photograph the open horizon. On an authorised Atrato excursion frame the mangroves from the boat.",
         "kind": "Gulf and estuary",
         "hours": "Visit the coast in daylight. The operator confirms separate departures for delta excursions.",
-        "fees": "Looking across the gulf from the promenade is separate from chartering a boat. Get a return quote for the delta."
+        "fees": "Looking across the gulf from the promenade is separate from chartering a boat. Get a return quote for the delta.",
+        "visitTip": "For a first visit, look across the gulf from a public stretch of its east shore. If you want to see Bocas del Atrato, look for a boat itinerary that names the river mouth explicitly."
       },
       "zh": {
         "name": "乌拉巴湾",
@@ -2154,7 +2249,8 @@
         "photo": "从内科克利滨海步道拍开阔地平线；另行安排河口船游时，从船上拍红树林。",
         "kind": "海湾与河口",
         "hours": "白天从岸上观景；前往三角洲的船班由运营方另行确认。",
-        "fees": "步道观海与包船无关；如去三角洲，请提前查往返船费。"
+        "fees": "步道观海与包船无关；如去三角洲，请提前查往返船费。",
+        "visitTip": "初次到访，可先从东岸的公共岸段看海湾。若专程去阿特拉托河口，选船时核对行程是否明确写到河口。"
       }
     },
     "duration": "30–45"
@@ -2165,7 +2261,7 @@
     "imageSource": "https://www.monteria.gov.co/info/monteria_bco/media/galeria347.jpg",
     "credit": "Alcaldía de Montería",
     "town": "Montería, Córdoba",
-    "map": "Parque Simón Bolívar, Montería, Córdoba, Colombia",
+    "map": "Centro histórico de Montería, Córdoba, Colombia",
     "operator": "Alcaldía de Montería",
     "copy": {
       "es": {
@@ -2186,7 +2282,8 @@
         "photo": "Desde el parque encuadra la catedral con la plaza. Desde Avenida Primera compara un planchón con el perfil de la orilla opuesta.",
         "kind": "Paseo urbano",
         "hours": "Haz el tramo a pie con luz de día. Comercios y actividades tienen horarios propios.",
-        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento."
+        "fees": "El paseo por la calle pública no requiere entrada. Comidas y compras se pagan al establecimiento.",
+        "visitTip": "Reserva el centro para la segunda parte del trayecto desde la terminal o el aeropuerto. Camina primero por la plaza de la catedral y termina con el río a la vista desde la Avenida Primera."
       },
       "en": {
         "name": "Montería on the Sinú",
@@ -2206,7 +2303,8 @@
         "photo": "Frame the cathedral against the square from the park. On Avenida Primera frame a ferry against the opposite bank.",
         "kind": "Town walk",
         "hours": "Plan this walk in daylight. Shops and events keep their own hours.",
-        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases."
+        "fees": "The public street walk needs no admission ticket. Pay individual businesses for food and purchases.",
+        "visitTip": "Make the city centre your next leg after the bus terminal or airport. Walk through the cathedral square first and finish with the river in view from Avenida Primera."
       },
       "zh": {
         "name": "锡努河畔的蒙特里亚",
@@ -2226,7 +2324,8 @@
         "photo": "从公园拍座堂与广场；到第一大道，将渡船与对岸地形同框。",
         "kind": "城区步行",
         "hours": "建议白天走这一段。商铺、活动各有自己的时间。",
-        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。"
+        "fees": "走公共街道无需门票；用餐、购物向对应店家付费。",
+        "visitTip": "从客运站或机场到达后，把市中心安排为下一段。先走主教座堂前的广场，再到第一大道以锡努河景收尾。"
       }
     },
     "duration": "60–90"
@@ -2259,7 +2358,9 @@
           "Plaza de Bolívar",
           "Corredor de los puestos",
           "Costado del río Sinú"
-        ]
+        ],
+        "visitTip": "Prueba dos encuadres: uno oblicuo desde la plaza para las arcadas y otro desde el corredor que mira al Sinú. Deja para la vuelta la parada para comer.",
+        "historyDetail": "Para leer el edificio, fíjate en cómo la galería da sombra a la actividad comercial sin cortar su conexión con la plaza. La perspectiva desde la ribera muestra la segunda cara del mercado."
       },
       "en": {
         "name": "Santa Cruz de Lorica Public Market",
@@ -2279,7 +2380,9 @@
           "Plaza de Bolívar",
           "Market stall corridor",
           "Sinú river side"
-        ]
+        ],
+        "visitTip": "Try two angles: an oblique view of the arches from the square and a view from the river-facing corridor. Save your meal stop for the return through the market.",
+        "historyDetail": "To read the building, notice how the covered gallery shades trade while keeping it connected to the square. The riverbank shows a second face of the market."
       },
       "zh": {
         "name": "圣克鲁斯德洛里卡公共市场",
@@ -2299,7 +2402,9 @@
           "玻利瓦尔广场",
           "市场摊位回廊",
           "锡努河一侧"
-        ]
+        ],
+        "visitTip": "可以拍两个角度：从广场斜拍连续拱廊，再从朝向锡努河的一侧向外取景。回到摊位区时再坐下用餐。",
+        "historyDetail": "看建筑时，留意带顶的拱廊如何为交易遮阳，同时保持与广场相通。绕到河岸，还能看到市场朝河的一面。"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2332,7 +2437,9 @@
           "Vista frontal desde el parque",
           "Entrada de la catedral",
           "Salida hacia el centro"
-        ]
+        ],
+        "visitTip": "Desde el parque, alinea la portada con el eje de la cámara. Cerca del templo, mira cómo los vanos apuntados contrastan con la composición simétrica de la fachada.",
+        "historyDetail": "La ornamentación concentra la atención en el centro, mientras las torres marcan los extremos de la fachada. Compáralas desde la plaza antes de detenerte en el detalle de la portada."
       },
       "en": {
         "name": "San Jerónimo Cathedral, Montería",
@@ -2352,7 +2459,9 @@
           "Front view from the park",
           "Cathedral entrance",
           "Exit towards the town centre"
-        ]
+        ],
+        "visitTip": "From the park, line up your camera with the central doorway. Closer to the church, notice how the pointed openings contrast with the façade’s symmetrical layout.",
+        "historyDetail": "Ornament draws the eye towards the centre, while the towers mark the edges of the façade. Compare these from the square before looking closely at the doorway."
       },
       "zh": {
         "name": "蒙特里亚圣赫罗尼莫主教座堂",
@@ -2372,7 +2481,9 @@
           "公园正面视角",
           "主教座堂入口",
           "朝市中心离开"
-        ]
+        ],
+        "visitTip": "从公园正对中心门洞构图。走近教堂后，仔细看尖拱开口和整体对称布局的搭配。",
+        "historyDetail": "装饰把视线引向正立面中央，两侧塔楼界定了建筑的轮廓。先从广场看整体比例，再走近观察门洞细部。"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2405,7 +2516,8 @@
           "Borde arbolado de la plaza",
           "Eje frente a la catedral",
           "Salida hacia la Ronda del Sinú"
-        ]
+        ],
+        "visitTip": "Entra por un lado arbolado, cruza el eje de la catedral y vuelve por la sombra. Ese recorrido corto muestra cómo se usan los bancos y senderos en un día corriente."
       },
       "en": {
         "name": "Simón Bolívar Park, Montería",
@@ -2425,7 +2537,8 @@
           "Tree-lined edge of the square",
           "Central axis facing the cathedral",
           "Exit towards the Ronda del Sinú"
-        ]
+        ],
+        "visitTip": "Enter by a tree-lined side, cross the cathedral axis and return through the shade. This short circuit shows how the benches and paths are used on an ordinary day."
       },
       "zh": {
         "name": "蒙特里亚西蒙·玻利瓦尔公园",
@@ -2445,7 +2558,8 @@
           "树荫广场边缘",
           "正对主教座堂的中轴线",
           "朝锡努河滨的出口"
-        ]
+        ],
+        "visitTip": "从树荫较多的一侧进入，横穿正对教堂的中轴，再沿树荫折回。这一小圈能看到长椅、步道在平日的使用情形。"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2478,7 +2592,9 @@
           "Salida peatonal de la terminal",
           "Vista desde la acera",
           "Regreso al acceso de la terminal"
-        ]
+        ],
+        "visitTip": "Desde la acera de la terminal, busca un ángulo que separe visualmente a los dos bailarines. Espera a que pase el tráfico para que se aprecien juntos los gestos de ambos.",
+        "historyDetail": "La instalación se presentó a finales de 2022. Su emplazamiento en la terminal convierte el homenaje a la música y el baile cordobeses en una de las primeras imágenes para quien llega por carretera."
       },
       "en": {
         "name": "Porro Monument, Montería",
@@ -2498,7 +2614,9 @@
           "Bus terminal pedestrian exit",
           "View from the pavement",
           "Return to the terminal entrance"
-        ]
+        ],
+        "visitTip": "From the bus-terminal pavement, find an angle that makes the dancers distinct. Wait for a break in traffic so both figures’ gestures are visible.",
+        "historyDetail": "The installation was unveiled in late 2022. Placing it by the terminal made this tribute to Córdoba’s music and dance one of the first sights for visitors arriving by road."
       },
       "zh": {
         "name": "蒙特里亚波罗舞纪念雕塑",
@@ -2518,7 +2636,9 @@
           "客运站行人出口",
           "人行道观景点",
           "返回客运站入口"
-        ]
+        ],
+        "visitTip": "从客运站人行道找一个能把两位舞者轮廓分开的角度。等车流间隙再拍，让两人的手势都能看清。",
+        "historyDetail": "雕塑于 2022 年底亮相。它设在客运站附近，让乘车来访的人一抵达蒙特里亚就能看到这座向科尔多瓦音乐和舞蹈致敬的作品。"
       }
     },
     "checkedOn": "2026-12-11"
@@ -2551,7 +2671,8 @@
           "Acceso público del sector El Muelle",
           "Calles urbanas hacia Mi Remanso",
           "Regreso al centro"
-        ]
+        ],
+        "visitTip": "Empieza por el muelle y usa las calles del pueblo para enlazar con Mi Remanso cuando la orilla no tenga paso. Haz la foto desde un acceso público con vista despejada al litoral."
       },
       "en": {
         "name": "Arboletes urban waterfront walk",
@@ -2571,7 +2692,8 @@
           "Public access in El Muelle",
           "Town streets towards Mi Remanso",
           "Return to the town centre"
-        ]
+        ],
+        "visitTip": "Start at the pier and use town streets to reach Mi Remanso wherever the shore has no through passage. Take your photograph from a public access point with a clear coastal view."
       },
       "zh": {
         "name": "阿沃莱特斯城区海岸步行",
@@ -2591,7 +2713,8 @@
           "码头一带公共入口",
           "通往米雷曼索的城区街道",
           "返回市中心"
-        ]
+        ],
+        "visitTip": "从码头出发，岸边走不通时经城区街道去米雷曼索。选视野开阔的公共入口拍摄海岸。"
       }
     },
     "checkedOn": "2026-12-11"

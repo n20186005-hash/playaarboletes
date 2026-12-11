@@ -1,6 +1,7 @@
 import stops from '@/data/coastStops.json';
 import type { Locale } from '@/i18n/routing';
 import type {ReactNode} from 'react';
+import { Link } from '@/i18n/routing';
 
 const labels = {
   es: ['Explorar', 'Acerca de', 'Consejos para la visita', 'Rasgos del lugar', 'Información básica', 'Nombre local', 'Ubicación', 'Tipo y gestión', 'Tiempo sugerido en el lugar', 'Condiciones de acceso', 'Horario de apertura', 'Entradas y gastos', 'Cómo llegar', 'Paisaje y vida local', 'Ruta a pie y precauciones', 'Dónde hacer fotografías', 'Dónde alojarse', 'Fotografía del lugar', 'Opiniones de visitantes', 'Guía de navegación', 'Preguntas frecuentes', 'Consultar opiniones en Google Maps', 'Abrir el destino en Google Maps', 'Fuente consultada', 'Volver al directorio', 'minutos, sin traslados', 'Fuente de la fotografía'],
@@ -41,51 +42,97 @@ const practicalQuestions = {
   zh: ['什么时候到访合适？', '需要准备哪些费用？'],
 };
 
+const onwardStops = {
+  Necoclí: 'malecon-las-americas',
+  Montería: 'ronda-del-sinu',
+  Lorica: 'mercado-publico-de-lorica',
+  Arboletes: 'playa-juan',
+  Turbo: 'turbo',
+};
+
+const nextQuestion = {
+  es: '¿Qué otra parada puedo sumar en el mismo municipio?',
+  en: 'What else can I visit in the same town?',
+  zh: '同一城镇还可以顺路去哪里？',
+};
+
+const guideLabels = {
+  es: {
+    managedBy: 'Responsables del lugar', map: 'Buscar en Google Maps',
+    history: 'Historia y entorno', plan: 'Cómo organizar la visita',
+    before: 'Antes de salir', start: 'Punto de referencia para llegar',
+  },
+  en: {
+    managedBy: 'Who looks after this place', map: 'Search Google Maps',
+    history: 'History and setting', plan: 'How to plan your visit',
+    before: 'Before setting out', start: 'Arrival landmark',
+  },
+  zh: {
+    managedBy: '管理与运营方', map: '在 Google 地图搜索',
+    history: '历史与景观', plan: '怎么安排游览',
+    before: '出发前须知', start: '到达时的参照地点',
+  },
+};
+
 export default function CoastStop({slug, locale, topic = false}: {slug: string; locale: Locale; topic?: boolean}) {
   const p = stops.find(place => place.slug === slug);
   if (!p) return null;
   const c = p.copy[locale];
-  const [explore,about,advice,features,basic,name,location,kind,time,conditions,hours,fees,arrive,discover,walk,photo,stay,gallery,reviews,directions,faq,reviewLink,mapLink,source,directory,minutes,imageSource] = labels[locale];
+  const [,about,advice,features,basic,name,location,kind,time,conditions,hours,fees,arrive,,walk,photo,stay,gallery,reviews,directions,faq,reviewLink,,source,directory,minutes,imageSource] = labels[locale];
+  const guide = guideLabels[locale];
+  const mapDestination = p.map.split(',')[0];
   const path = topic ? slug : 'attractions/' + slug;
   const mapHref = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.map);
   const stayTown = p.town.includes('Lorica') ? 'Lorica' : p.town.split(',')[0] as keyof typeof lodging;
+  const onward = stops.find(stop => stop.slug === onwardStops[stayTown] && stop.slug !== slug);
   const faqEntries = [
     [c.question, c.answer],
     [c.lookQuestion, c.look],
     [c.accessQuestion, c.access],
     [practicalQuestions[locale][0], c.hours],
     [practicalQuestions[locale][1], c.fees],
+    ...(onward ? [[nextQuestion[locale], (
+      <Link href={{pathname:'/attractions/[slug]', params:{slug:onward.slug}}} className="underline">
+        {onward.copy[locale].name}
+      </Link>
+    )]] as const : []),
   ];
-  const facts = [[name,p.copy.es.name],[location,p.map],[kind,c.kind+' · '+p.operator],[time,p.duration+' '+minutes],[conditions,c.access]];
+  const facts = [[name,p.copy.es.name],[location,p.map],[kind,c.kind],[guide.managedBy,p.operator],[time,p.duration+' '+minutes],[conditions,c.access]];
   return <div className="mb-10 space-y-8" style={{color:'var(--text-primary)'}}>
     <div className="space-y-2"><p className="font-medium">{c.kind} · {p.town}</p>
       <p>{c.look}</p>
       <nav className="flex flex-wrap gap-x-4 gap-y-2 text-sm font-medium" aria-label={{es:'Guía e idiomas',en:'Guide and languages',zh:'指南与语言'}[locale]}>
-        <a className="underline" href="#hours">{hours}</a><a className="underline" href={mapHref}>{mapLink}</a><a className="underline" href="#reviews">{reviews}</a>
+        <a className="underline" href="#hours">{hours}</a><a className="underline" href={mapHref}>{guide.map} · {mapDestination}</a><a className="underline" href="#reviews">{reviews}</a>
         {(['es','en','zh'] as const).map(lang => <a key={lang} href={'/'+lang+'/'+path} hrefLang={lang} aria-current={lang === locale ? 'page' : undefined} className="underline">{{es:'Español',en:'English',zh:'中文'}[lang]}</a>)}
       </nav></div>
-    <Section id="explore" title={explore+' '+c.name}><p>{c.route}</p>
-      <h3 className="font-display text-lg font-semibold">{about} {c.name}</h3><p>{p.operator} · {c.access}</p><p>{c.body.split(/(?<=[。.!?])\s*/u)[0]}</p>
-      <h3 className="font-semibold">{advice}</h3><p>{c.legs[0]} → {c.legs[1]} · {p.duration} {minutes}.</p>
+    <section id="management" className="space-y-3 rounded-xl p-5 sm:p-6" style={{background:'var(--bg-tertiary)',border:'1px solid var(--border-color)'}}>
+      <h2 className="font-display text-xl sm:text-2xl font-semibold">{about} {c.name}</h2>
+      <dl className="space-y-2">
+        <div><dt className="font-semibold">{guide.managedBy}</dt><dd lang="es">{p.operator}</dd></div>
+      </dl>
+      <p>{c.access}</p>
+      <p className="text-sm"><a className="underline" href={p.source}>{source}</a> · {p.checkedOn ?? '2026-11-24'}</p>
+    </section>
+    <Section id="explore" title={guide.plan}>
+      <h3 className="font-semibold">{advice}</h3><p>{c.visitTip}</p>
       <h3 className="font-semibold">{features}</h3><p>{c.look}</p>
     </Section>
     <Section id="basics" title={basic}><dl className="divide-y" style={{borderColor:'var(--border-color)'}}>{facts.map(([k,v])=><div key={k} className="py-2 sm:grid sm:grid-cols-3 sm:gap-4"><dt className="font-semibold">{k}</dt><dd className="sm:col-span-2">{v}</dd></div>)}</dl></Section>
     <Section id="hours" title={hours}><p>{c.hours}</p></Section>
     <Section id="fees" title={fees}><p>{c.fees}</p></Section>
-    <Section id="getting-there" title={arrive}><p>{p.town} → {c.legs[0]}</p><p>{c.route}</p></Section>
-    <Section id="landscape" title={discover}><p>{c.body}</p></Section>
-    <Section id="walk" title={walk}><ol className="list-decimal ps-6 space-y-1">{c.legs.map(leg=><li key={leg}>{leg}</li>)}</ol><p>{c.answer}</p></Section>
+    <Section id="getting-there" title={arrive}><p>{c.route}</p><p><strong>{guide.start}</strong> · <span lang="es">{mapDestination}</span></p></Section>
+    <Section id="landscape" title={guide.history}><p>{c.body}</p>{c.historyDetail && <p>{c.historyDetail}</p>}</Section>
+    <Section id="walk" title={walk}><ol className="list-decimal ps-6 space-y-1">{c.legs.map(leg=><li key={leg}>{leg}</li>)}</ol><h3 className="font-semibold">{guide.before}</h3><p>{c.answer}</p></Section>
     <Section id="viewpoints" title={photo}><p>{c.photo}</p></Section>
-    <Section id="lodging" title={stay}><p>{lodging[stayTown][locale]}</p><p>{c.legs[0]} → {c.legs[1]}</p></Section>
+    <Section id="lodging" title={stay}><p>{lodging[stayTown][locale]}</p></Section>
     {p.imageSource && <Section id="photograph" title={gallery}><figure>
       <img src={'/region/'+slug+'.webp'} alt={c.name+' · '+p.town} loading="lazy" className="w-full h-auto rounded-xl" />
       <figcaption className="text-sm mt-2">{c.name} · {p.town} · <a className="underline" href={p.imageSource}>{imageSource} · {p.credit}</a></figcaption>
     </figure></Section>}
     <Section id="reviews" title={reviews}><a className="underline" href={mapHref}>{reviewLink} · {slug === 'playa-juan' ? p.map.split(',')[0] : p.copy.es.name}</a></Section>
-    <Section id="navigation" title={directions}><p>{p.map}</p><a className="font-semibold underline" href={mapHref}>{mapLink}</a></Section>
+    <Section id="navigation" title={directions}><p>{p.map}</p><a className="font-semibold underline" href={mapHref}>{guide.map} · {mapDestination}</a></Section>
     {!topic && <Section id="faqs" title={faq}>{faqEntries.map(([q,a]) =>
       <details key={q} className="rounded-lg p-4 mb-2" style={{background:'var(--bg-tertiary)'}}><summary className="font-medium cursor-pointer">{q}</summary><p className="mt-2">{a}</p></details>)}</Section>}
-    <p className="text-sm"><a className="underline" href={p.source}>{source}</a> · {p.checkedOn ?? '2026-11-24'}</p>
-    <a className="underline" href={'/'+locale+'/attractions'}>{directory}</a>
+    <Link className="underline" href="/attractions" locale={locale}>{directory}</Link>
   </div>;
 }

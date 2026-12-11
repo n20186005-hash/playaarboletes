@@ -14,7 +14,7 @@ export default async function NearbyExplorations({ excludeHub = true }: Props) {
   const items = attractions.filter((a) => !(excludeHub && a.hub));
 
   return (
-    <section className="section-padding" style={{ background: 'var(--bg-primary)' }}>
+    <section id="nearby-explorations" className="section-padding" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-4xl mx-auto">
         <p
           className="text-sm font-semibold tracking-widest uppercase mb-2"
@@ -30,11 +30,18 @@ export default async function NearbyExplorations({ excludeHub = true }: Props) {
         </h2>
         <div className="w-12 h-0.5 mb-6" style={{ background: 'var(--accent)' }} />
         <p
-          className="text-lg leading-relaxed mb-10"
+          className="text-lg leading-relaxed mb-5"
           style={{ color: 'var(--text-secondary)' }}
         >
           {t('intro')}
         </p>
+
+        {excludeHub && (
+          <Link href="/attractions" className="inline-block mb-8 rounded-lg px-4 py-2 font-semibold"
+            style={{ border: '1px solid var(--border-color)', color: 'var(--accent)' }}>
+            {{ es: 'Ver el directorio de lugares cercanos', en: 'Browse all nearby places', zh: '查看周边景点目录' }[locale]}
+          </Link>
+        )}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           {(['volcan-de-lodo','castillo-de-arboletes'] as const).map(slug => (
