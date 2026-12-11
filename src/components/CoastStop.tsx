@@ -1,6 +1,7 @@
 import stops from '@/data/coastStops.json';
 import type { Locale } from '@/i18n/routing';
 import questions from '@/data/visitQuestions.json';
+import googleRatings from '@/data/googleRatings.json';
 import type { ReactElement, ReactNode } from 'react';
 import { Link } from '@/i18n/routing';
 
@@ -93,12 +94,20 @@ const guideLabels = {
   },
 };
 
+const ratingCopy = {
+  es: { locale: 'es-CO', label: 'Valoración de Google Maps', count: 'reseñas', checked: 'Fuente consultada el' },
+  en: { locale: 'en', label: 'Google Maps rating', count: 'reviews', checked: 'Source checked on' },
+  zh: { locale: 'zh-CN', label: 'Google 地图评分', count: '条评价', checked: '来源核对日期' },
+};
+
 export default function CoastStop({slug, locale, topic = false}: {slug: string; locale: Locale; topic?: boolean}) {
   const p = stops.find(place => place.slug === slug);
   if (!p) return null;
   const c = p.copy[locale];
   const [,about,advice,features,basic,name,location,kind,time,conditions,hours,fees,arrive,,walk,photo,stay,gallery,reviews,directions,faq,reviewLink,,source,directory,minutes,imageSource] = labels[locale];
   const guide = guideLabels[locale];
+  const rating = googleRatings[slug as keyof typeof googleRatings];
+  const ratingText = ratingCopy[locale];
   const mapDestination = p.map.split(',')[0];
   const path = topic ? slug : 'attractions/' + slug;
   const mapHref = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.map);
@@ -142,6 +151,17 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     <section id="visit-overview" className="space-y-3">
       <p className="font-medium">{c.kind} · <span lang="es">{p.town}</span></p>
       <p className="text-lg">{c.look}</p>
+      {rating && (
+        <div id="google-rating" className="space-y-1">
+          <p className="font-semibold">
+            {ratingText.label} · {new Intl.NumberFormat(ratingText.locale, { minimumFractionDigits: 1 }).format(rating.score)}/5
+            {' ('}{new Intl.NumberFormat(ratingText.locale).format(rating.count)} {ratingText.count}{')'}
+          </p>
+          <p className="text-sm">
+            <span lang="es">{rating.place}</span> · <a className="underline" href={rating.source}>{ratingText.checked} <time dateTime={rating.checkedOn}>{rating.checkedOn}</time></a>
+          </p>
+        </div>
+      )}
       <dl className="grid gap-3 sm:grid-cols-2">
         <div><dt className="font-semibold">{hours}</dt><dd>{c.hours}</dd></div>
         <div><dt className="font-semibold">{guide.onSite}</dt><dd>{visitLength}</dd></div>

@@ -1,0 +1,65 @@
+{
+  "playa-juan": {
+    "place": "Muelle Turístico Arboletes",
+    "score": 4.7,
+    "count": 66,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/CgoI6t6N2PO0ur5DEAE?ap=MAA&gl=co&gsas=1&hl=es&rp=SAI&ts=CAEaVAo2EjIyJTB4OGU0NDI5YjJkOWE4YTc4MzoweDU0MGEzNmNhNzU4MTk1OWE6CUFudGlvcXVpYRoAEhoSFAoHCOoPEAIYBRIHCOoPEAIYBhgBMgIQACoJCgU6A0NPUBoA"
+  },
+  "volcan-de-lodo": {
+    "place": "Volcán De Lodo",
+    "score": 4.3,
+    "count": 1725,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/ChoI5MvNge-0hvuCARoNL2cvMTFzd2swenlrMBAB?ap=MAA&gl=co&gsas=1&hl=es&rp=OAFIAg&ts=CAEaVAo2EjIyJTB4OGU0NDI5YjJkOWE4YTc4MzoweDU0MGEzNmNhNzU4MTk1OWE6CUFudGlvcXVpYRoAEhoSFAoHCOoPEAgYFBIHCOoPEAgYFRgBMgIQACoJCgU6A0NPUBoA"
+  },
+  "castillo-de-arboletes": {
+    "place": "Riviera Del Sol Hotel Spa",
+    "score": 4.6,
+    "count": 2500,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/CgsI8Y-02aqupJ32ARAB?ap=MAA&rp=OAFIAg&ts=CAESABpTCjUSMTIlMHg4ZTU5YmE5YWU4OTA0NWYzOjB4ODkxYTI3YjJiN2E5N2UyMjoIQ8OzcmRvYmEaABIaEhQKBwjlDxAEGBESBwjlDxAEGBIYATICEAAqDwoLKAFKAiABOgNVU0QaAA"
+  },
+  "playa-el-totumo": {
+    "place": "Playa El Totumo",
+    "score": 4.3,
+    "count": 227,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/CgoIhtWvmcT21Zg8EAE"
+  },
+  "playa-el-pescador": {
+    "place": "Playa El Pescador",
+    "score": 4.5,
+    "count": 142,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/ChoI0rvN26uAqeCFARoNL2cvMTFsbDQxc3g0MhAB"
+  },
+  "ronda-del-sinu": {
+    "place": "Ronda del Sinú",
+    "score": 4.7,
+    "count": 1663,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/ChkI2bOuzty20JvVARoML2cvMWhjNHJ3c2ZjEAE"
+  },
+  "catedral-san-jeronimo": {
+    "place": "Catedral San Jerónimo de Montería",
+    "score": 4.6,
+    "count": 532,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/ChoIu5jR6Jy2-vDEARoNL2cvMTFkemRkMDVwYxAB?ap=ugEGcHJpY2Vz"
+  },
+  "monumento-al-porro": {
+    "place": "Monumento al Porro",
+    "score": 4.3,
+    "count": 16,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com.co/travel/hotels/entity/ChoIu5jR6Jy2-vDEARoNL2cvMTFkemRkMDVwYxAB?ap=ugEGcHJpY2Vz"
+  },
+  "mercado-publico-de-lorica": {
+    "place": "Mercado Público Lorica",
+    "score": 4.6,
+    "count": 314,
+    "checkedOn": "2026-12-11",
+    "source": "https://www.google.com/maps/search/Lorica%2C%20Bajo%20S%C3%ADn%C3%BA%2C%20C%C3%B3rdoba%2C%20231020%2C%20Colombia"
+  }
+}
