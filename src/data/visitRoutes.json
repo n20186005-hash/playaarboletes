@@ -1,0 +1,290 @@
+{
+  "callejon-las-palmas": {
+    "nearby": "murales-necocli",
+    "walkDetail": {
+      "es": "Antes de volver al parque, elige una fachada y compara una escena de trabajo con otra de celebración. Mira desde el borde de la calle para dejar libre el paso de los comercios.",
+      "en": "Before returning to the park, pick a façade and compare a scene of working life with a celebration. Stand at the edge of the lane to leave shop entrances clear.",
+      "zh": "折回主公园前，选一面墙比较描绘劳动和庆祝活动的画面。站在巷边观看，给商铺入口留出通道。"
+    }
+  },
+  "arbol-del-amor": {
+    "nearby": "centro-el-carlos",
+    "walkDetail": {
+      "es": "Acuerda el acceso a la finca antes de dejar Necoclí. En el árbol, fíjate en el contraste entre la corteza y la luz del interior desde fuera del tronco. Usa la misma puerta para volver.",
+      "en": "Arrange farm access before leaving Necoclí. At the tree, look from outside the trunk at the contrast between bark and the light inside. Return through the same gate.",
+      "zh": "离开内科克利前先约好牧场入口。到树旁后，在树干外观察树皮与树洞内光线的反差，再从原来的大门返回。"
+    }
+  },
+  "casa-nuestras-culturas": {
+    "nearby": "murales-necocli",
+    "walkDetail": {
+      "es": "En recepción, pide primero la biblioteca. Desde allí vuelve al vestíbulo y deja las salas activas para el horario que indique el personal. Así puedes hacer una visita corta sin interrumpir los ensayos.",
+      "en": "Ask for the library at reception first. Return to the lobby and leave active rehearsal rooms for the time staff indicate. This makes for a short visit without interrupting rehearsals.",
+      "zh": "先在接待处询问图书馆的位置。看完回到大厅，排练中的房间按工作人员安排参观。短暂停留也可以避开排练时段。"
+    }
+  },
+  "cementerio-necocli": {
+    "nearby": "playa-san-sebastian",
+    "walkDetail": {
+      "es": "Desde la puerta municipal, recorre el pasillo de una sección y vuelve al acceso principal. Lee las advocaciones de los bloques sin entrar en los espacios de las familias.",
+      "en": "From the municipal gate, walk down one section aisle and return to the main entrance. Read the devotional names of the blocks from the public aisle, giving families space.",
+      "zh": "从市立墓园门口进入，沿一处墓区的通道走一段，再回到主入口。在公共通道上辨认墓区名称，给祭扫家属留出空间。"
+    }
+  },
+  "centro-el-carlos": {
+    "nearby": "volcan-el-carlos",
+    "walkDetail": {
+      "es": "Empieza por la maloca de la colección y distingue una urna ceremonial de una pieza de uso cotidiano. Regresa al mostrador antes de salir y organiza el cráter como una parada aparte.",
+      "en": "Start in the collection’s maloca and distinguish a ceremonial urn from an everyday object. Return to the visitor desk before leaving and plan the crater as a separate stop.",
+      "zh": "先到展出馆藏的传统长屋，比较一件仪式用陶瓮和一件日常用品。离开前回到接待处。泥火山口另作一站。"
+    }
+  },
+  "cerro-del-aguila": {
+    "nearby": "ensenada-rionegro",
+    "walkDetail": {
+      "es": "Guarda el encuentro en Bobal antes de salir. Desde el mirador distingue la playa bajo el cerro y el borde del humedal más lejos. Deja el descenso para el mismo camino de acceso.",
+      "en": "Save the Bobal meeting point before leaving. From the lookout, pick out the beach below and the wetland edge farther away. Descend by your approach route.",
+      "zh": "出发前保存博瓦尔的会合点。到观景处先找山脚下的海滩，再辨认远处湿地的边界，下山走来时的路。"
+    }
+  },
+  "cienaga-marimonda": {
+    "nearby": "cienaga-el-salado",
+    "walkDetail": {
+      "es": "En la orilla firme, busca primero el límite de la vegetación y después el agua abierta. Reserva tiempo en un solo punto de observación y conserva el acceso acordado como rumbo de regreso.",
+      "en": "From firm ground, identify the vegetation edge and then the open water. Give one viewpoint time and use your agreed access point as the return landmark.",
+      "zh": "站在稳固岸边，先找植被边界，再看开阔水面。留一点时间在同一个机位观察，回程认准约好的入口。"
+    }
+  },
+  "cienaga-el-salado": {
+    "nearby": "cienaga-marimonda",
+    "walkDetail": {
+      "es": "Desde el acceso, elige un punto firme desde el que se vea tanto agua como vegetación. Observa la transición hacia el margen inundable y vuelve por el sendero de entrada.",
+      "en": "From the access point, choose firm ground with a view of both water and vegetation. Watch the transition to the floodable edge and retrace the entry path.",
+      "zh": "从入口找一处地面稳固、能同时看到水面和植被的位置。观察两者向易淹岸带过渡的地方，再沿入口的小径返回。"
+    }
+  },
+  "ensenada-rionegro": {
+    "nearby": "cerro-del-aguila",
+    "walkDetail": {
+      "es": "Anota el embarcadero de ida y vuelta al reservar. En la ensenada, observa cómo cambia el paisaje del agua abierta a las raíces de los mangles sin bajar de la embarcación.",
+      "en": "Write down the departure and return landing when booking. In the inlet, watch the landscape shift from open water to mangrove roots from aboard the boat.",
+      "zh": "预约时记下出发和返回的码头。在船上观察景观如何从开阔水面变成红树林根系。"
+    }
+  },
+  "iglesia-del-carmen": {
+    "nearby": "malecon-las-americas",
+    "walkDetail": {
+      "es": "Detente fuera para ver completa la fachada. Si el templo está en uso, conserva el recorrido exterior y sigue hacia el malecón. Cuando el acceso esté abierto, mira la nave desde el fondo.",
+      "en": "Pause outside to see the entire façade. If a service is underway, stay outside and continue to the promenade. When the church is open, view the nave from the back.",
+      "zh": "先在室外看完整的教堂立面。遇到礼拜，可看完外观后接着走滨海步道。开放入内时，从中殿后方观察室内空间。"
+    }
+  },
+  "malecon-las-americas": {
+    "nearby": "playa-el-turista",
+    "walkDetail": {
+      "es": "Empieza en Carrera 44 con Calle 46 y mira desde un banco cómo las calles transversales llegan al golfo. Vuelve por el lado de los comercios si vas a comer o continuar por el pueblo.",
+      "en": "Start at Carrera 44 and Calle 46. From a bench, watch how the cross streets reach the gulf. Return by the shop side if you want a meal or plan to continue into town.",
+      "zh": "从 44 大道与 46 街交叉口出发，在长椅附近看横街怎样接到海湾。接下来要吃饭或逛镇上，就从商铺一侧折回。"
+    }
+  },
+  "muelle-base-nautica": {
+    "nearby": "malecon-las-americas",
+    "walkDetail": {
+      "es": "Distingue la pasarela pública de las filas de embarque. Para mirar los pilotes basta detenerse junto al paseo. Si vas a viajar, conserva el billete a mano para identificar la fila correcta.",
+      "en": "Distinguish the public walkway from boarding lines. The piles are visible from the promenade. If you are travelling, keep your ticket handy to identify the right queue.",
+      "zh": "先分清公共步道与登船队列。从步道边就能看见码头支撑桩。若要坐船，把船票放在手边，以便核对队列。"
+    }
+  },
+  "murales-necocli": {
+    "nearby": "callejon-las-palmas",
+    "walkDetail": {
+      "es": "Busca primero los murales del entorno de la escuela Gerardo Ocampo y guarda la segunda escuela como otra referencia del paseo. Lee las pinturas desde la acera y termina en las calles próximas a la playa.",
+      "en": "Start near Gerardo Ocampo school and save the second school as a separate walking landmark. Look at the murals from the pavement and finish in the streets by the beach.",
+      "zh": "先看赫拉尔多·奥坎波学校周边的墙画，把第二所学校记作下一处步行地标。站在人行道观察，最后走到靠海的街区。"
+    }
+  },
+  "playa-el-pescador": {
+    "nearby": "playa-el-turista",
+    "walkDetail": {
+      "es": "Llega por el frente de los restaurantes. Mira las labores de pesca desde un lateral y vuelve hacia el casco urbano por la salida que usaste al llegar, dejando libre el tramo de trabajo.",
+      "en": "Approach by the restaurant frontage. Watch fishing activity from one side and return to town by the access you used on arrival, keeping the working stretch clear.",
+      "zh": "从餐馆沿街的一侧走到海边。站在侧面看渔民作业，返回城区时走来时的入口，并避开作业岸段。"
+    }
+  },
+  "playa-el-turista": {
+    "nearby": "malecon-las-americas",
+    "walkDetail": {
+      "es": "Desde el parque principal baja por un acceso público y apunta el cruce al que conduce. Usa una segunda salida solo cuando puedas enlazar con una calle del pueblo.",
+      "en": "Walk from the main park down a public approach and note the junction it leads to. Use a second exit only when it connects to a town street.",
+      "zh": "从主公园经公共入口下到沙滩，记住入口所接的路口。若要从另一处离开，先看出口是否接回城区街道。"
+    }
+  },
+  "playa-la-primavera": {
+    "nearby": "playa-el-turista",
+    "walkDetail": {
+      "es": "Empieza por el acceso que conecta con el casco urbano. Camina por la franja de arena seca y toma la salida a la calle como referencia para cerrar el tramo.",
+      "en": "Start at the approach from town. Walk along dry sand and use the street exit as the landmark for ending the stretch.",
+      "zh": "从连接城区的入口下到海边，沿干沙走一段。以通回街道的出口作为这段步行的终点。"
+    }
+  },
+  "playa-el-totumo": {
+    "nearby": "rio-necocli",
+    "walkDetail": {
+      "es": "Acuerda la recogida en El Totumo antes de bajar a la playa. Mira hacia la desembocadura del Caimán Nuevo desde tierra y vuelve por el acceso público.",
+      "en": "Arrange pickup in El Totumo before heading down to the beach. Look toward the Caimán Nuevo mouth from land and return by the public access.",
+      "zh": "下沙滩前先在埃尔托图莫村约好接车点。从岸上看凯曼努埃沃河口，再从公共入口往回走。"
+    }
+  },
+  "playa-mulatos": {
+    "nearby": "playa-san-sebastian",
+    "walkDetail": {
+      "es": "Toma el poblado como base de ida y vuelta. En la playa, elige un punto lateral para ver redes y aparejos y deja despejada la zona de trabajo.",
+      "en": "Use the village as your start and return point. On the beach, choose a spot to one side to watch the nets and gear while keeping the working area clear.",
+      "zh": "以穆拉托斯村为往返起点。到海边后从侧面观察渔网和渔具，把作业区域留给渔民。"
+    }
+  },
+  "playa-san-sebastian": {
+    "nearby": "playa-la-primavera",
+    "walkDetail": {
+      "es": "Desde la entrada de la vereda, busca el punto de arena firme donde se ven ambos lados del espolón. Usa el camino del poblado para regresar.",
+      "en": "From the village approach, look for firm sand with a view of both sides of the natural projection. Return by the village road.",
+      "zh": "从乡村入口下到海边，在稳固沙地找一个能看到天然岬状地形两侧的位置，再沿村路返回。"
+    }
+  },
+  "rio-necocli": {
+    "nearby": "playa-el-totumo",
+    "walkDetail": {
+      "es": "Deja el traslado acordado en la vereda y camina solo hasta el margen firme de la desembocadura. Mira primero las raíces a la sombra y luego la luz del agua hacia el golfo.",
+      "en": "Arrange your ride at the village and walk only as far as the firm river-mouth bank. Look first at the roots in the shade and then out toward the brighter water of the gulf.",
+      "zh": "先在内科克利河村约好往返车，在稳固的河口岸边停步。先观察阴影中的根系，再望向海湾较明亮的水面。"
+    }
+  },
+  "volcan-el-carlos": {
+    "nearby": "centro-el-carlos",
+    "walkDetail": {
+      "es": "Separa en el mapa el cráter y el centro arqueológico. Desde el sendero observa el borde bajo del cráter contra las lomas y regresa por el acceso que usaste.",
+      "en": "Save the crater and the archaeological centre separately on the map. From the path, look at the low rim against the hills and retrace your entry route.",
+      "zh": "在地图上把火山口和考古中心分别保存。从小径看低矮的火山口边缘与山丘的对比，再从原入口返回。"
+    }
+  },
+  "volcan-virgen-del-cobre": {
+    "nearby": "volcan-el-carlos",
+    "walkDetail": {
+      "es": "Confirma la entrada en la hacienda antes de caminar. En el punto habilitado, observa la boca de lodo dentro del paisaje rural y regresa por el mismo acceso.",
+      "en": "Confirm access at the estate before walking. From the designated point, look at the mud vent within its rural setting and return through the same entrance.",
+      "zh": "步行前先向庄园确认入口。在开放观察点看泥口与乡间地貌的关系，再走原入口返回。"
+    }
+  },
+  "ronda-del-sinu": {
+    "nearby": "planchones-del-sinu",
+    "walkDetail": {
+      "es": "Usa la Avenida Primera para empezar al lado del agua. En la Plaza María Varilla, gira la vista hacia el centro para entender cómo se conectan el río y las calles.",
+      "en": "Start by the water on Avenida Primera. At Plaza María Varilla, turn toward the city centre to see how the river and town streets connect.",
+      "zh": "从第一大道贴近河岸的一侧出发。到玛丽亚·瓦里亚广场后回望市中心，看看河岸怎样接到城区街道。"
+    }
+  },
+  "planchones-del-sinu": {
+    "nearby": "ronda-del-sinu",
+    "walkDetail": {
+      "es": "Observa una llegada completa desde la espera antes de hacer fila. Ubica también el punto de regreso para separar el cruce del río de la caminata por la Ronda.",
+      "en": "Watch one full arrival from the waiting area before queuing. Identify the return landing so you can plan the river crossing separately from the walk along the Ronda.",
+      "zh": "排队前先在等候区看一次完整靠岸，并认清返程码头，把过河和沿锡努河滨散步分开安排。"
+    }
+  },
+  "pasaje-del-sol": {
+    "nearby": "ronda-del-sinu",
+    "walkDetail": {
+      "es": "Cruza el pasaje completo antes de elegir mesa. Si vas a salir tarde, acuerda dónde te recogerá el vehículo en la calle de acceso.",
+      "en": "Walk the full passage before choosing a table. If you plan to leave late, agree on a pickup point on the approach street.",
+      "zh": "先走过整段太阳巷再选餐馆。如果晚上较晚离开，提前约好车辆在入口街道的上车点。"
+    }
+  },
+  "catedral-de-lorica": {
+    "nearby": "mercado-publico-de-lorica",
+    "walkDetail": {
+      "es": "Desde la plaza, busca una posición que reúna las torres y las fachadas vecinas. Luego sigue hacia el mercado y termina con la vista del río desde el lado de los puestos.",
+      "en": "From the square, find a spot that frames the towers and nearby façades together. Continue toward the market and finish with a river view from the stall side.",
+      "zh": "在广场找一处能同时看到教堂双塔和邻近建筑立面的位置。接着去市场，在摊位朝河的一侧以锡努河景收尾。"
+    }
+  },
+  "volcan-de-lodo": {
+    "nearby": "playa-juan",
+    "walkDetail": {
+      "es": "Desde el acceso del parque, sigue las indicaciones del personal hasta el área de observación. Busca una vista que reúna el relieve del cráter y la costa; vuelve por la entrada del parque.",
+      "en": "At the park entrance, follow staff directions to the viewing area. Look for a view with both crater relief and coastline, then return to the entrance.",
+      "zh": "从园区入口按现场指引到观景区。找能同时看见火山口地势和海岸的角度，最后回到园区入口。"
+    }
+  },
+  "castillo-de-arboletes": {
+    "nearby": "playa-juan",
+    "walkDetail": {
+      "es": "En la recepción, verifica qué zona incluye tu reserva. Antes de dirigirte a las piscinas, fija el punto donde se reunirá el grupo al terminar.",
+      "en": "At reception, check which area your booking covers. Before heading toward the pools, agree where your group will meet afterwards.",
+      "zh": "在接待处核对预订包含哪些区域。进泳池区前先约好游玩结束后的会合点。"
+    }
+  },
+  "turbo": {
+    "nearby": "golfo-de-uraba",
+    "walkDetail": {
+      "es": "Empieza desde el lado urbano de El Waffe. Observa desde el borde público el movimiento del embarcadero y separa ese tramo de la visita a las calles del mercado.",
+      "en": "Start on the town side of El Waffe. Watch landing activity from the public edge and treat the market streets as a separate leg.",
+      "zh": "从埃尔瓦费靠城区的一侧出发。在公共一侧看码头活动，再单独安排市场街区的步行。"
+    }
+  },
+  "golfo-de-uraba": {
+    "nearby": "malecon-las-americas",
+    "walkDetail": {
+      "es": "Para la vista de la orilla oriental, empieza en el malecón de Necoclí y vuelve por el paseo. Si tu destino es Bocas del Atrato, reserva ese recorrido fluvial por separado.",
+      "en": "For the east-shore view, start and return along the Necoclí promenade. If you want Bocas del Atrato, arrange that river trip separately.",
+      "zh": "想从东岸看海湾，可从内科克利滨海步道往返。若目的地是阿特拉托河口，另行安排水路行程。"
+    }
+  },
+  "monteria": {
+    "nearby": "ronda-del-sinu",
+    "walkDetail": {
+      "es": "Desde Parque Simón Bolívar baja hacia Avenida Primera. Guarda la Plaza María Varilla como referencia de llegada para dividir la visita entre el centro y el río.",
+      "en": "From Simón Bolívar Park, walk down toward Avenida Primera. Use Plaza María Varilla as your arrival landmark to split the visit between the city centre and the river.",
+      "zh": "从西蒙·玻利瓦尔公园走向第一大道。把玛丽亚·瓦里亚广场作为抵达地标，将行程分成老城区和河滨两段。"
+    }
+  },
+  "mercado-publico-de-lorica": {
+    "nearby": "catedral-de-lorica",
+    "walkDetail": {
+      "es": "Entra por el lado de Plaza de Bolívar para ver la secuencia de arcadas. Cruza el corredor de puestos hacia el Sinú y regresa por el mercado si vas a comer.",
+      "en": "Enter from Plaza de Bolívar to see the line of arches. Cross the stall corridor toward the Sinú and return through the market if you plan to eat.",
+      "zh": "从玻利瓦尔广场一侧进入，先看连续的拱廊，再穿过摊位走廊去锡努河。如果要吃饭，返程再经过市场。"
+    }
+  },
+  "catedral-san-jeronimo": {
+    "nearby": "parque-simon-bolivar-monteria",
+    "walkDetail": {
+      "es": "Empieza de frente en el parque para leer el conjunto de las torres. Después acércate a los arcos de la entrada y vuelve por el lado del casco urbano.",
+      "en": "Start facing the cathedral from the park to take in both towers. Then approach the entrance arches and return on the town-centre side.",
+      "zh": "从公园正面看教堂双塔的整体布局，再走近入口看尖拱，从靠市中心的一侧返回。"
+    }
+  },
+  "parque-simon-bolivar-monteria": {
+    "nearby": "ronda-del-sinu",
+    "walkDetail": {
+      "es": "Pasa del borde arbolado al eje central que mira a la catedral. Si vas al río, usa la salida hacia la Ronda del Sinú como final de la parada.",
+      "en": "Move from the tree-lined edge to the central axis facing the cathedral. If you are going to the river, finish the stop at the exit toward the Ronda del Sinú.",
+      "zh": "从有树荫的公园边缘走到正对教堂的中轴。打算去河边时，从通往锡努河滨的一侧离开。"
+    }
+  },
+  "monumento-al-porro": {
+    "nearby": "parque-simon-bolivar-monteria",
+    "walkDetail": {
+      "es": "Sal por el acceso peatonal de la terminal y elige en la acera un ángulo con ambos bailarines a la vista. Vuelve por la entrada de la terminal para enlazar con el siguiente tramo.",
+      "en": "Leave by the bus terminal’s pedestrian exit and find a pavement angle with both dancers in view. Return to the terminal entrance for the next leg.",
+      "zh": "从客运站行人出口出来，在人行道上找能看见两位舞者的角度。随后回到客运站口，衔接下一段行程。"
+    }
+  },
+  "playa-juan": {
+    "nearby": "volcan-de-lodo",
+    "walkDetail": {
+      "es": "Empieza en el muelle Flor del Paraíso. Enlaza con Mi Remanso por calles urbanas si el borde de playa está cortado y vuelve por el centro antes de continuar a otro sector.",
+      "en": "Start at Flor del Paraíso pier. Use town streets to reach Mi Remanso if the beach edge is cut off, then return through the town centre before continuing to another sector.",
+      "zh": "从弗洛尔德尔帕拉伊索码头出发。岸边走不通时，经城区街道前往米雷曼索。去下一段海岸前，先走城区道路折回。"
+    }
+  }
+}

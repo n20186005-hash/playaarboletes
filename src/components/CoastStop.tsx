@@ -2,6 +2,7 @@ import stops from '@/data/coastStops.json';
 import type { Locale } from '@/i18n/routing';
 import questions from '@/data/visitQuestions.json';
 import googleRatings from '@/data/googleRatings.json';
+import visitRoutes from '@/data/visitRoutes.json';
 import type { ReactElement, ReactNode } from 'react';
 import { Link } from '@/i18n/routing';
 
@@ -44,18 +45,10 @@ const practicalQuestions = {
   zh: ['什么时候到访合适？', '需要准备哪些费用？'],
 };
 
-const onwardStops = {
-  Necoclí: 'malecon-las-americas',
-  Montería: 'ronda-del-sinu',
-  Lorica: 'mercado-publico-de-lorica',
-  Arboletes: 'playa-juan',
-  Turbo: 'turbo',
-};
-
-const nextQuestion = {
-  es: '¿Qué otra parada puedo sumar en el mismo municipio?',
-  en: 'What else can I visit in the same town?',
-  zh: '同一城镇还可以顺路去哪里？',
+const companionLabels = {
+  es: { heading: 'Otra parada para el mismo viaje', question: '¿Qué otra visita puedo sumar a este itinerario?', walkMap: 'Inicio del paseo por la orilla oriental' },
+  en: { heading: 'Another stop for this trip', question: 'What else can I add to this itinerary?', walkMap: 'Start of the east-shore walk' },
+  zh: { heading: '同一趟旅行可搭配的景点', question: '这趟行程还可以搭配哪一站？', walkMap: '东岸步行起点' },
 };
 
 const guideLabels = {
@@ -112,7 +105,20 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
   const path = topic ? slug : 'attractions/' + slug;
   const mapHref = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.map);
   const stayTown = p.town.includes('Lorica') ? 'Lorica' : p.town.split(',')[0] as keyof typeof lodging;
-  const onward = stops.find(stop => stop.slug === onwardStops[stayTown] && stop.slug !== slug);
+  const route = visitRoutes[slug as keyof typeof visitRoutes];
+  const onward = stops.find(stop => stop.slug === route?.nearby);
+  const companion = companionLabels[locale];
+  const onwardHref = onward && (
+    onward.slug === 'volcan-de-lodo' || onward.slug === 'castillo-de-arboletes'
+      ? { pathname: '/' + onward.slug as '/volcan-de-lodo' | '/castillo-de-arboletes' }
+      : { pathname: '/attractions/[slug]' as const, params: { slug: onward.slug } }
+  );
+  const onwardLink = onward && onwardHref && (
+    <Link href={onwardHref} className="underline">{onward.copy[locale].name}</Link>
+  );
+  const shoreWalkMap = slug === 'golfo-de-uraba'
+    ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Malecón de las Américas, Necoclí, Antioquia, Colombia')
+    : undefined;
   const routeStart = c.legs[0];
   const routeEnd = c.legs[c.legs.length - 1];
   const visitLength = p.duration + ' ' + minutes;
@@ -125,14 +131,10 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     [practicalQuestions[locale][1], c.fees],
     ...(placeQuestion ? [[placeQuestion[0], placeQuestion[1]]] as [string, string][] : []),
     [guide.dayPlan, visitLength],
-    [guide.entryPlan, routeStart + ' → ' + routeEnd],
+    [guide.entryPlan, route?.walkDetail[locale] ?? routeStart + ' → ' + routeEnd],
     [guide.photoPlan, c.photo],
     [guide.mapPlan, <a className="underline" href={mapHref} lang="es">{mapDestination}</a>],
-    ...(onward ? [[nextQuestion[locale], (
-      <Link href={{pathname:'/attractions/[slug]', params:{slug:onward.slug}}} className="underline">
-        {onward.copy[locale].name}
-      </Link>
-    )]] as [[string, ReactElement]] : []),
+    [companion.question, onwardLink ?? c.visitTip],
   ];
   const facts: Array<[string, string | ReactElement]> = [
     [name, <span lang="es">{p.copy.es.name}</span>],
@@ -190,7 +192,11 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     <Section id="fees" title={fees}><p>{c.fees}</p></Section>
     <Section id="getting-there" title={arrive}><p>{c.route}</p><p><strong>{guide.start}</strong> · <span lang="es">{mapDestination}</span></p></Section>
     <Section id="landscape" title={guide.history}><p>{c.body}</p>{c.historyDetail && <p>{c.historyDetail}</p>}</Section>
-    <Section id="walk" title={walk}><ol className="list-decimal ps-6 space-y-1">{c.legs.map(leg=><li key={leg}>{leg}</li>)}</ol></Section>
+    <Section id="walk" title={walk}>
+      {route && <p>{route.walkDetail[locale]}</p>}
+      <ol className="list-decimal ps-6 space-y-1">{c.legs.map(leg=><li key={leg}>{leg}</li>)}</ol>
+      {shoreWalkMap && <a href={shoreWalkMap} className="underline">{companion.walkMap}</a>}
+    </Section>
     <Section id="visitor-notes" title={guide.before}><p>{c.access}</p><p>{c.answer}</p></Section>
     <Section id="viewpoints" title={photo}><p>{c.photo}</p></Section>
     <Section id="lodging" title={stay}><p>{lodging[stayTown][locale]}</p></Section>
@@ -202,6 +208,10 @@ export default function CoastStop({slug, locale, topic = false}: {slug: string; 
     <Section id="navigation" title={directions}><p lang="es">{p.map}</p><a className="font-semibold underline" href={mapHref}>{guide.map} · {mapDestination}</a></Section>
     <Section id="faqs" title={faq}>{(topic ? faqEntries.slice(5) : faqEntries).map(([q,a]) =>
       <details key={q} className="rounded-lg p-4 mb-2" style={{background:'var(--bg-tertiary)'}}><summary className="font-medium cursor-pointer">{q}</summary><p className="mt-2">{a}</p></details>)}</Section>
+    {onward && <Section id="companion-stop" title={companion.heading}>
+      <p>{onwardLink}</p>
+      <p>{onward.copy[locale].look}</p>
+    </Section>}
     <Link className="underline" href="/attractions" locale={locale}>{directory}</Link>
   </div>;
 }
